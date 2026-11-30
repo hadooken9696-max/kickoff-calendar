@@ -1,0 +1,2623 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kickoff-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kick-offs
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+X-PUBLISHED-TTL:PT3H
+BEGIN:VEVENT
+UID:slot-20261127T173000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261127T173000Z
+DTEND:20261127T192000Z
+SUMMARY:⚽ 2 kick-offs: 2. Bundesliga
+DESCRIPTION:1. FC Heidenheim 1846 vs 1. FC Nürnberg (2. Bundesliga)\nVfL 
+ Bochum vs SV Darmstadt 98 (2. Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: 2. Bundesliga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875536@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261127T190000Z
+DTEND:20261127T205000Z
+SUMMARY:⚽ FC Groningen vs Willem II
+DESCRIPTION:Eredivisie
+LOCATION:Euroborg
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ FC Groningen vs Willem II
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261127T193000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261127T193000Z
+DTEND:20261127T212000Z
+SUMMARY:⚽ 2 kick-offs: Bundesliga\, La Liga 2
+DESCRIPTION:Leganés vs CD Sabadell (La Liga 2)\nWerder Bremen vs Borussia
+  Mönchengladbach (Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Bundesliga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261127T194500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261127T194500Z
+DTEND:20261127T213500Z
+SUMMARY:⚽ 2 kick-offs: Ligue 1\, Serie A
+DESCRIPTION:Brest vs Paris FC (Ligue 1)\nVenezia vs Bologna (Serie A)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Ligue 1\, Serie A
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261127T200000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261127T200000Z
+DTEND:20261127T215000Z
+SUMMARY:⚽ 3 kick-offs: Championship\, La Liga\, Premier League
+DESCRIPTION:Nottingham Forest vs Chelsea (Premier League)\nSouthampton vs 
+ Middlesbrough (Championship)\nLevante vs Racing Santander (La Liga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: Championship\, La Liga\, Premier League
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885389@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261127T201500Z
+DTEND:20261127T220500Z
+SUMMARY:⚽ Maritimo vs C.D. Nacional
+DESCRIPTION:Primeira Liga
+LOCATION:Estádio do Marítimo
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Maritimo vs C.D. Nacional
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401841337@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261127T230000Z
+DTEND:20261128T005000Z
+SUMMARY:⚽ Fluminense vs Cruzeiro
+DESCRIPTION:Brasileirão Série A
+LOCATION:Estadio do Maracana
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Fluminense vs Cruzeiro
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261128T120000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T120000Z
+DTEND:20261128T135000Z
+SUMMARY:⚽ 3 kick-offs: 2. Bundesliga
+DESCRIPTION:Dynamo Dresden vs St. Pauli (2. Bundesliga)\nHertha Berlin vs 
+ Karlsruher SC (2. Bundesliga)\nHolstein Kiel vs Kaiserslautern (2. Bundes
+ liga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: 2. Bundesliga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261128T123000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T123000Z
+DTEND:20261128T142000Z
+SUMMARY:⚽ 7 kick-offs: Championship\, League One\, League Two
+DESCRIPTION:Blackburn Rovers vs Charlton Athletic (Championship)\nLincoln 
+ City vs Wolverhampton Wanderers (Championship)\nPreston North End vs Norw
+ ich City (Championship)\nMilton Keynes Dons vs Notts County (League One)\
+ nPeterborough United vs Cambridge United (League One)\nBristol Rovers vs 
+ Tranmere Rovers (League Two)\nExeter City vs Crawley Town (League Two)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 7 kick-offs: Championship\, League One\, League Two
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261128T130000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T130000Z
+DTEND:20261128T145000Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Real Betis vs Rayo Vallecano (La Liga)\nLas Palmas vs FC Andor
+ ra (La Liga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261128T140000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T140000Z
+DTEND:20261128T155000Z
+SUMMARY:⚽ 4 kick-offs: Serie A\, Serie B
+DESCRIPTION:Frosinone vs Parma (Serie A)\nAscoli vs Virtus Entella (Serie 
+ B)\nCarrarese vs Juve Stabia (Serie B)\nEmpoli vs Hellas Verona (Serie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 4 kick-offs: Serie A\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261128T143000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T143000Z
+DTEND:20261128T162000Z
+SUMMARY:⚽ 4 kick-offs: Bundesliga
+DESCRIPTION:FC Cologne vs SV Elversberg (Bundesliga)\nHamburg SV vs Bayern
+  Munich (Bundesliga)\nMainz vs 1. FC Union Berlin (Bundesliga)\nSC Paderb
+ orn 07 vs Schalke 04 (Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 4 kick-offs: Bundesliga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261128T150000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T150000Z
+DTEND:20261128T165000Z
+SUMMARY:⚽ 32 kick-offs: Championship\, League One\, League Two\, Premier
+  League\, Scottish Premiership
+DESCRIPTION:Leeds United vs Coventry City (Premier League)\nManchester Uni
+ ted vs Brentford (Premier League)\nBirmingham City vs Bolton Wanderers (C
+ hampionship)\nDerby County vs Watford (Championship)\nMillwall vs Burnley
+  (Championship)\nQueens Park Rangers vs Sheffield United (Championship)\n
+ West Bromwich Albion vs Bristol City (Championship)\nWest Ham United vs S
+ toke City (Championship)\nWrexham vs Portsmouth (Championship)\nAFC Wimbl
+ edon vs Barnsley (League One)\nBromley vs Burton Albion (League One)\nLei
+ cester City vs Mansfield Town (League One)\nLuton Town vs Oxford United (
+ League One)\nSheffield Wednesday vs Reading (League One)\nStevenage vs Bl
+ ackpool (League One)\nStockport County vs Leyton Orient (League One)\nWig
+ an Athletic vs Plymouth Argyle (League One)\nWycombe Wanderers vs Bradfor
+ d City (League One)\nColchester United vs York City (League Two)\nCrewe A
+ lexandra vs Grimsby Town (League Two)\nFleetwood Town vs Accrington Stanl
+ ey (League Two)\nPort Vale vs Newport County (League Two)\nRochdale vs Ba
+ rnet (League Two)\nRotherham United vs Oldham Athletic (League Two)\nSalf
+ ord City vs Gillingham (League Two)\nShrewsbury Town vs Cheltenham Town (
+ League Two)\nSwindon Town vs Chesterfield (League Two)\nWalsall vs Northa
+ mpton Town (League Two)\nAberdeen vs Dundee (Scottish Premiership)\nDunde
+ e United vs St Johnstone (Scottish Premiership)\nRangers vs Falkirk (Scot
+ tish Premiership)\nSt Mirren vs Kilmarnock (Scottish Premiership)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 32 kick-offs: Championship\, League One\, League Two\, Pre
+ mier League\, Scottish Premiership
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261128T151500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T151500Z
+DTEND:20261128T170500Z
+SUMMARY:⚽ 3 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Málaga vs Athletic Club (La Liga)\nAlbacete vs Tenerife (La L
+ iga 2)\nEldense vs Girona (La Liga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261128T153000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T153000Z
+DTEND:20261128T172000Z
+SUMMARY:⚽ 3 kick-offs: Eredivisie\, Primeira Liga
+DESCRIPTION:Excelsior vs Telstar (Eredivisie)\nArouca vs Rio Ave (Primeira
+  Liga)\nMoreirense vs Santa Clara (Primeira Liga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: Eredivisie\, Primeira Liga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261128T161500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T161500Z
+DTEND:20261128T180500Z
+SUMMARY:⚽ 2 kick-offs: Ligue 1\, Serie B
+DESCRIPTION:Angers vs Lens (Ligue 1)\nVicenza vs Cesena (Serie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Ligue 1\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874826@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T170000Z
+DTEND:20261128T185000Z
+SUMMARY:⚽ Torino vs Lazio
+DESCRIPTION:Serie A
+LOCATION:Stadio Olimpico Grande Torino
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Torino vs Lazio
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261128T173000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T173000Z
+DTEND:20261128T192000Z
+SUMMARY:⚽ 5 kick-offs: Bundesliga\, La Liga\, La Liga 2\, MLS\, Premier 
+ League
+DESCRIPTION:Ipswich Town vs Aston Villa (Premier League)\nElche vs Atléti
+ co Madrid (La Liga)\nEibar vs Burgos (La Liga 2)\nVfB Stuttgart vs Eintra
+ cht Frankfurt (Bundesliga)\nCharlotte FC vs Chicago Fire FC (MLS)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 5 kick-offs: Bundesliga\, La Liga\, La Liga 2\, MLS\, Prem
+ ier League
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261128T174500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T174500Z
+DTEND:20261128T193500Z
+SUMMARY:⚽ 2 kick-offs: Eredivisie\, Scottish Premiership
+DESCRIPTION:PSV Eindhoven vs Go Ahead Eagles (Eredivisie)\nMotherwell vs H
+ ibernian (Scottish Premiership)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Eredivisie\, Scottish Premiership
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885393@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T180000Z
+DTEND:20261128T195000Z
+SUMMARY:⚽ Académico de Viseu vs Alverca
+DESCRIPTION:Primeira Liga
+LOCATION:Estádio do Fontelo
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Académico de Viseu vs Alverca
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401899522@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T183000Z
+DTEND:20261128T202000Z
+SUMMARY:⚽ Palermo vs Benevento
+DESCRIPTION:Serie B
+LOCATION:Stadio Renzo Barbera
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Palermo vs Benevento
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261128T193000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T193000Z
+DTEND:20261128T212000Z
+SUMMARY:⚽ 2 kick-offs: 2. Bundesliga\, MLS
+DESCRIPTION:VfL Osnabruck vs Hannover 96 (2. Bundesliga)\nHouston Dynamo F
+ C vs San Jose Earthquakes (MLS)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: 2. Bundesliga\, MLS
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261128T194500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T194500Z
+DTEND:20261128T213500Z
+SUMMARY:⚽ 5 kick-offs: Ligue 1\, Serie A
+DESCRIPTION:Le Havre AC vs Strasbourg (Ligue 1)\nLe Mans vs Lille (Ligue 1
+ )\nNice vs Troyes (Ligue 1)\nParis Saint-Germain vs Lorient (Ligue 1)\nIn
+ ternazionale vs Genoa (Serie A)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 5 kick-offs: Ligue 1\, Serie A
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261128T200000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T200000Z
+DTEND:20261128T215000Z
+SUMMARY:⚽ 3 kick-offs: Eredivisie\, La Liga\, La Liga 2
+DESCRIPTION:Real Madrid vs Alavés (La Liga)\nReal Valladolid vs Real Soci
+ edad II (La Liga 2)\nSC Cambuur vs Sparta Rotterdam (Eredivisie)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: Eredivisie\, La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885385@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T203000Z
+DTEND:20261128T222000Z
+SUMMARY:⚽ Vitória de Guimaraes vs Estrela
+DESCRIPTION:Primeira Liga
+LOCATION:Estádio D. Afonso Henriques
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Vitória de Guimaraes vs Estrela
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401933723@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T213000Z
+DTEND:20261128T232000Z
+SUMMARY:⚽ Philadelphia Union vs New England Revolution
+DESCRIPTION:MLS
+LOCATION:Subaru Park
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Philadelphia Union vs New England Revolution
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401933722@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261128T233000Z
+DTEND:20261129T012000Z
+SUMMARY:⚽ FC Cincinnati vs Nashville SC
+DESCRIPTION:MLS
+LOCATION:TQL Stadium
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ FC Cincinnati vs Nashville SC
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401841336@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T000000Z
+DTEND:20261129T015000Z
+SUMMARY:⚽ Botafogo vs Bahia
+DESCRIPTION:Brasileirão Série A
+LOCATION:Joao Havelange Stadium
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Botafogo vs Bahia
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401931997@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T010000Z
+DTEND:20261129T025000Z
+SUMMARY:⚽ Atlas vs Toluca
+DESCRIPTION:Liga MX
+LOCATION:Estadio Jalisco
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Atlas vs Toluca
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401933726@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T013000Z
+DTEND:20261129T032000Z
+SUMMARY:⚽ LAFC vs St. Louis CITY SC
+DESCRIPTION:MLS
+LOCATION:BMO Stadium
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ LAFC vs St. Louis CITY SC
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401931996@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T031000Z
+DTEND:20261129T050000Z
+SUMMARY:⚽ América vs Monterrey
+DESCRIPTION:Liga MX
+LOCATION:Estadio Banorte
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ América vs Monterrey
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401933721@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T040000Z
+DTEND:20261129T055000Z
+SUMMARY:⚽ Portland Timbers vs FC Dallas
+DESCRIPTION:MLS
+LOCATION:Providence Park
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Portland Timbers vs FC Dallas
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875538@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T111500Z
+DTEND:20261129T130500Z
+SUMMARY:⚽ ADO Den Haag vs FC Utrecht
+DESCRIPTION:Eredivisie
+LOCATION:ADO Den Haag Stadium
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ ADO Den Haag vs FC Utrecht
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875031@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T113000Z
+DTEND:20261129T132000Z
+SUMMARY:⚽ Udinese vs Fiorentina
+DESCRIPTION:Serie A
+LOCATION:Stadio Friuli
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Udinese vs Fiorentina
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261129T120000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T120000Z
+DTEND:20261129T135000Z
+SUMMARY:⚽ 2 kick-offs: Championship\, Premier League
+DESCRIPTION:Everton vs Liverpool (Premier League)\nSwansea City vs Cardiff
+  City (Championship)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Championship\, Premier League
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261129T123000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T123000Z
+DTEND:20261129T142000Z
+SUMMARY:⚽ 3 kick-offs: 2. Bundesliga
+DESCRIPTION:1. FC Magdeburg vs Energie Cottbus (2. Bundesliga)\nSpVgg Greu
+ ther Fürth vs Arminia Bielefeld (2. Bundesliga)\nTSV Eintracht Braunschw
+ eig vs VfL Wolfsburg (2. Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: 2. Bundesliga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261129T130000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T130000Z
+DTEND:20261129T145000Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Valencia vs Osasuna (La Liga)\nGranada vs Ceuta (La Liga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261129T133000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T133000Z
+DTEND:20261129T152000Z
+SUMMARY:⚽ 2 kick-offs: Eredivisie
+DESCRIPTION:Feyenoord Rotterdam vs Ajax Amsterdam (Eredivisie)\nFortuna Si
+ ttard vs Heerenveen (Eredivisie)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Eredivisie
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261129T140000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T140000Z
+DTEND:20261129T155000Z
+SUMMARY:⚽ 4 kick-offs: Ligue 1\, Serie A\, Serie B
+DESCRIPTION:AJ Auxerre vs Marseille (Ligue 1)\nSassuolo vs Napoli (Serie A
+ )\nModena vs Padova (Serie B)\nSudtirol vs Mantova (Serie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 4 kick-offs: Ligue 1\, Serie A\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261129T140500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T140500Z
+DTEND:20261129T155500Z
+SUMMARY:⚽ 4 kick-offs: Premier League
+DESCRIPTION:Brighton & Hove Albion vs Newcastle United (Premier League)\nC
+ rystal Palace vs Hull City (Premier League)\nFulham vs AFC Bournemouth (P
+ remier League)\nSunderland vs Tottenham Hotspur (Premier League)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 4 kick-offs: Premier League
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401884724@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T143000Z
+DTEND:20261129T162000Z
+SUMMARY:⚽ SC Freiburg vs RB Leipzig
+DESCRIPTION:Bundesliga
+LOCATION:Europa-Park Stadion
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ SC Freiburg vs RB Leipzig
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878330@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T150000Z
+DTEND:20261129T165000Z
+SUMMARY:⚽ Heart of Midlothian vs Celtic
+DESCRIPTION:Scottish Premiership
+LOCATION:Tynecastle Park
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Heart of Midlothian vs Celtic
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261129T151500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T151500Z
+DTEND:20261129T170500Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Deportivo vs Barcelona (La Liga)\nMallorca vs Castellón (La L
+ iga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875532@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T154500Z
+DTEND:20261129T173500Z
+SUMMARY:⚽ PEC Zwolle vs AZ Alkmaar
+DESCRIPTION:Eredivisie
+LOCATION:MAC³PARK Stadion
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ PEC Zwolle vs AZ Alkmaar
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261129T161500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T161500Z
+DTEND:20261129T180500Z
+SUMMARY:⚽ 2 kick-offs: Ligue 1\, Serie B
+DESCRIPTION:Toulouse vs Stade Rennais (Ligue 1)\nSampdoria vs Cremonese (S
+ erie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Ligue 1\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261129T163000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T163000Z
+DTEND:20261129T182000Z
+SUMMARY:⚽ 2 kick-offs: Bundesliga\, Premier League
+DESCRIPTION:Arsenal vs Manchester City (Premier League)\nTSG Hoffenheim vs
+  FC Augsburg (Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Bundesliga\, Premier League
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874769@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T170000Z
+DTEND:20261129T185000Z
+SUMMARY:⚽ AS Roma vs Monza
+DESCRIPTION:Serie A
+LOCATION:Olimpico
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ AS Roma vs Monza
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261129T173000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T173000Z
+DTEND:20261129T192000Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Celta Vigo vs Villarreal (La Liga)\nCádiz vs Córdoba (La Lig
+ a 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885390@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T180000Z
+DTEND:20261129T195000Z
+SUMMARY:⚽ Gil Vicente vs Estoril
+DESCRIPTION:Primeira Liga
+LOCATION:Estádio Cidade de Barcelos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Gil Vicente vs Estoril
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261129T183000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T183000Z
+DTEND:20261129T202000Z
+SUMMARY:⚽ 2 kick-offs: Bundesliga\, Serie B
+DESCRIPTION:Borussia Dortmund vs Bayer Leverkusen (Bundesliga)\nArezzo vs 
+ Pisa (Serie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Bundesliga\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261129T190000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T190000Z
+DTEND:20261129T205000Z
+SUMMARY:⚽ 3 kick-offs: Brasileirão Série A\, Eredivisie
+DESCRIPTION:Coritiba vs Flamengo (Brasileirão Série A)\nVitória vs Sant
+ os (Brasileirão Série A)\nNEC Nijmegen vs FC Twente (Eredivisie)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: Brasileirão Série A\, Eredivisie
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261129T194500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T194500Z
+DTEND:20261129T213500Z
+SUMMARY:⚽ 2 kick-offs: Ligue 1\, Serie A
+DESCRIPTION:Lyon vs AS Monaco (Ligue 1)\nComo vs Juventus (Serie A)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Ligue 1\, Serie A
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261129T200000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T200000Z
+DTEND:20261129T215000Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Real Sociedad vs Sevilla (La Liga)\nAlmería vs Sporting Gijó
+ n (La Liga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885387@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T203000Z
+DTEND:20261129T222000Z
+SUMMARY:⚽ FC Porto vs Sporting CP
+DESCRIPTION:Primeira Liga
+LOCATION:Estádio do Dragão
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ FC Porto vs Sporting CP
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261129T213000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T213000Z
+DTEND:20261129T232000Z
+SUMMARY:⚽ 3 kick-offs: Brasileirão Série A
+DESCRIPTION:Corinthians vs Grêmio (Brasileirão Série A)\nInternacional 
+ vs Red Bull Bragantino (Brasileirão Série A)\nMirassol vs Athletico-PR 
+ (Brasileirão Série A)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: Brasileirão Série A
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401841328@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261129T223000Z
+DTEND:20261130T002000Z
+SUMMARY:⚽ Atlético-MG vs Vasco da Gama
+DESCRIPTION:Brasileirão Série A
+LOCATION:Arena MRV
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Atlético-MG vs Vasco da Gama
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401931983@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261130T010700Z
+DTEND:20261130T025700Z
+SUMMARY:⚽ Guadalajara vs Pachuca
+DESCRIPTION:Liga MX
+LOCATION:Estadio Akron
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Guadalajara vs Pachuca
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401932000@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261130T030000Z
+DTEND:20261130T045000Z
+SUMMARY:⚽ Cruz Azul vs León
+DESCRIPTION:Liga MX
+LOCATION:Estadio Banorte
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Cruz Azul vs León
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875095@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261130T173000Z
+DTEND:20261130T192000Z
+SUMMARY:⚽ Lecce vs Atalanta
+DESCRIPTION:Serie A
+LOCATION:Via Del Mare
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Lecce vs Atalanta
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261130T193000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261130T193000Z
+DTEND:20261130T212000Z
+SUMMARY:⚽ 2 kick-offs: La Liga 2\, Serie B
+DESCRIPTION:Real Oviedo vs RC Celta Fortuna (La Liga 2)\nCatanzaro vs US A
+ vellino (Serie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga 2\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875019@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261130T194500Z
+DTEND:20261130T213500Z
+SUMMARY:⚽ Cagliari vs AC Milan
+DESCRIPTION:Serie A
+LOCATION:Unipol Domus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Cagliari vs AC Milan
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882792@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261130T200000Z
+DTEND:20261130T215000Z
+SUMMARY:⚽ Espanyol vs Getafe
+DESCRIPTION:La Liga
+LOCATION:RCDE Stadium
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Espanyol vs Getafe
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261130T201500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261130T201500Z
+DTEND:20261130T220500Z
+SUMMARY:⚽ 2 kick-offs: Primeira Liga
+DESCRIPTION:Benfica vs FC Famalicao (Primeira Liga)\nCasa Pia vs Braga (Pr
+ imeira Liga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Primeira Liga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401880712@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261201T190000Z
+DTEND:20261201T205000Z
+SUMMARY:⚽ Leyton Orient vs Peterborough United
+DESCRIPTION:League One
+LOCATION:Gaughan Group Stadium
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Leyton Orient vs Peterborough United
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261201T194500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261201T194500Z
+DTEND:20261201T213500Z
+SUMMARY:⚽ 23 kick-offs: League One\, League Two\, Scottish Championship
+DESCRIPTION:Barnsley vs Wycombe Wanderers (League One)\nBlackpool vs Luton
+  Town (League One)\nBradford City vs Milton Keynes Dons (League One)\nBur
+ ton Albion vs Wigan Athletic (League One)\nCambridge United vs Leicester 
+ City (League One)\nHuddersfield Town vs Stevenage (League One)\nMansfield
+  Town vs Stockport County (League One)\nNotts County vs AFC Wimbledon (Le
+ ague One)\nOxford United vs Sheffield Wednesday (League One)\nPlymouth Ar
+ gyle vs Bromley (League One)\nAccrington Stanley vs Crewe Alexandra (Leag
+ ue Two)\nBarnet vs Rotherham United (League Two)\nCheltenham Town vs Roch
+ dale (League Two)\nChesterfield vs Exeter City (League Two)\nCrawley Town
+  vs Port Vale (League Two)\nGillingham vs Swindon Town (League Two)\nGrim
+ sby Town vs Colchester United (League Two)\nNewport County vs Walsall (Le
+ ague Two)\nNorthampton Town vs Fleetwood Town (League Two)\nOldham Athlet
+ ic vs Bristol Rovers (League Two)\nYork City vs Shrewsbury Town (League T
+ wo)\nDunfermline Athletic vs Arbroath (Scottish Championship)\nGreenock M
+ orton vs Ayr United (Scottish Championship)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 23 kick-offs: League One\, League Two\, Scottish Champions
+ hip
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261201T200000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261201T200000Z
+DTEND:20261201T215000Z
+SUMMARY:⚽ 2 kick-offs: League One\, Premier League
+DESCRIPTION:Coventry City vs Ipswich Town (Premier League)\nReading vs Don
+ caster Rovers (League One)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: League One\, Premier League
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882698@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261202T180000Z
+DTEND:20261202T195000Z
+SUMMARY:⚽ Real Sociedad vs Real Madrid
+DESCRIPTION:La Liga
+LOCATION:Reale Arena
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Real Sociedad vs Real Madrid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261202T193000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261202T193000Z
+DTEND:20261202T212000Z
+SUMMARY:⚽ 4 kick-offs: Premier League
+DESCRIPTION:Chelsea vs Crystal Palace (Premier League)\nHull City vs Notti
+ ngham Forest (Premier League)\nLiverpool vs Sunderland (Premier League)\n
+ Manchester City vs Leeds United (Premier League)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 4 kick-offs: Premier League
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261202T194500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261202T194500Z
+DTEND:20261202T213500Z
+SUMMARY:⚽ 6 kick-offs: Scottish Premiership
+DESCRIPTION:Dundee vs Celtic (Scottish Premiership)\nFalkirk vs Motherwell
+  (Scottish Premiership)\nHeart of Midlothian vs Aberdeen (Scottish Premie
+ rship)\nKilmarnock vs Hibernian (Scottish Premiership)\nRangers vs Dundee
+  United (Scottish Premiership)\nSt Johnstone vs St Mirren (Scottish Premi
+ ership)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 6 kick-offs: Scottish Premiership
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261202T201500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261202T201500Z
+DTEND:20261202T220500Z
+SUMMARY:⚽ 4 kick-offs: Premier League
+DESCRIPTION:AFC Bournemouth vs Brighton & Hove Albion (Premier League)\nAs
+ ton Villa vs Everton (Premier League)\nBrentford vs Arsenal (Premier Leag
+ ue)\nNewcastle United vs Manchester United (Premier League)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 4 kick-offs: Premier League
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882700@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261202T203000Z
+DTEND:20261202T222000Z
+SUMMARY:⚽ Barcelona vs Atlético Madrid
+DESCRIPTION:La Liga
+LOCATION:Spotify Camp Nou
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Barcelona vs Atlético Madrid
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261203T003000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261203T003000Z
+DTEND:20261203T022000Z
+SUMMARY:⚽ 10 kick-offs: Brasileirão Série A
+DESCRIPTION:Athletico-PR vs São Paulo (Brasileirão Série A)\nBahia vs A
+ tlético-MG (Brasileirão Série A)\nCruzeiro vs Internacional (Brasileir
+ ão Série A)\nFlamengo vs Chapecoense (Brasileirão Série A)\nGrêmio v
+ s Mirassol (Brasileirão Série A)\nPalmeiras vs Coritiba (Brasileirão S
+ érie A)\nRed Bull Bragantino vs Fluminense (Brasileirão Série A)\nRemo
+  vs Corinthians (Brasileirão Série A)\nSantos vs Botafogo (Brasileirão
+  Série A)\nVasco da Gama vs Vitória (Brasileirão Série A)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 10 kick-offs: Brasileirão Série A
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878749@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261203T200000Z
+DTEND:20261203T215000Z
+SUMMARY:⚽ Tottenham Hotspur vs Fulham
+DESCRIPTION:Premier League
+LOCATION:Tottenham Hotspur Stadium
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Tottenham Hotspur vs Fulham
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261204T173000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261204T173000Z
+DTEND:20261204T192000Z
+SUMMARY:⚽ 2 kick-offs: 2. Bundesliga
+DESCRIPTION:Arminia Bielefeld vs Dynamo Dresden (2. Bundesliga)\nEnergie C
+ ottbus vs VfL Osnabruck (2. Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: 2. Bundesliga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875522@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261204T190000Z
+DTEND:20261204T205000Z
+SUMMARY:⚽ Telstar vs FC Groningen
+DESCRIPTION:Eredivisie
+LOCATION:711 Stadion
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Telstar vs FC Groningen
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261204T193000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261204T193000Z
+DTEND:20261204T212000Z
+SUMMARY:⚽ 3 kick-offs: Bundesliga\, Scottish Championship\, Serie B
+DESCRIPTION:Bayern Munich vs SC Paderborn 07 (Bundesliga)\nPisa vs Sampdor
+ ia (Serie B)\nLivingston vs Raith Rovers (Scottish Championship)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: Bundesliga\, Scottish Championship\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261204T194500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261204T194500Z
+DTEND:20261204T213500Z
+SUMMARY:⚽ 2 kick-offs: Ligue 1\, Serie A
+DESCRIPTION:Toulouse vs Paris Saint-Germain (Ligue 1)\nBologna vs AS Roma 
+ (Serie A)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Ligue 1\, Serie A
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261204T200000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261204T200000Z
+DTEND:20261204T215000Z
+SUMMARY:⚽ 2 kick-offs: Championship\, La Liga
+DESCRIPTION:Sheffield United vs West Ham United (Championship)\nAlavés vs
+  Espanyol (La Liga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Championship\, La Liga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885376@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261204T201500Z
+DTEND:20261204T220500Z
+SUMMARY:⚽ Sporting CP vs Maritimo
+DESCRIPTION:Primeira Liga
+LOCATION:Estádio José Alvalade
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Sporting CP vs Maritimo
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261205T120000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T120000Z
+DTEND:20261205T135000Z
+SUMMARY:⚽ 3 kick-offs: 2. Bundesliga
+DESCRIPTION:1. FC Nürnberg vs VfL Bochum (2. Bundesliga)\nKaiserslautern 
+ vs SpVgg Greuther Fürth (2. Bundesliga)\nKarlsruher SC vs Holstein Kiel 
+ (2. Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: 2. Bundesliga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261205T123000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T123000Z
+DTEND:20261205T142000Z
+SUMMARY:⚽ 5 kick-offs: Championship\, Premier League
+DESCRIPTION:Chelsea vs Liverpool (Premier League)\nBolton Wanderers vs Bla
+ ckburn Rovers (Championship)\nBristol City vs Swansea City (Championship)
+ \nMiddlesbrough vs Derby County (Championship)\nWatford vs Millwall (Cham
+ pionship)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 5 kick-offs: Championship\, Premier League
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261205T130000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T130000Z
+DTEND:20261205T145000Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Racing Santander vs Deportivo (La Liga)\nReal Sociedad II vs L
+ eganés (La Liga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261205T140000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T140000Z
+DTEND:20261205T155000Z
+SUMMARY:⚽ 4 kick-offs: Serie A\, Serie B
+DESCRIPTION:Monza vs Como (Serie A)\nCesena vs Carrarese (Serie B)\nMantov
+ a vs Ascoli (Serie B)\nModena vs Arezzo (Serie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 4 kick-offs: Serie A\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261205T143000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T143000Z
+DTEND:20261205T162000Z
+SUMMARY:⚽ 5 kick-offs: Bundesliga
+DESCRIPTION:1. FC Union Berlin vs Hamburg SV (Bundesliga)\nBayer Leverkuse
+ n vs Borussia Mönchengladbach (Bundesliga)\nFC Augsburg vs FC Cologne (B
+ undesliga)\nRB Leipzig vs Mainz (Bundesliga)\nSC Freiburg vs TSG Hoffenhe
+ im (Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 5 kick-offs: Bundesliga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261205T150000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T150000Z
+DTEND:20261205T165000Z
+SUMMARY:⚽ 21 kick-offs: Championship\, League One\, League Two\, Premier
+  League\, Scottish Championship\, Scottish Premiership
+DESCRIPTION:AFC Bournemouth vs Hull City (Premier League)\nAston Villa vs 
+ Crystal Palace (Premier League)\nLeeds United vs Ipswich Town (Premier Le
+ ague)\nManchester United vs Coventry City (Premier League)\nCardiff City 
+ vs Lincoln City (Championship)\nCharlton Athletic vs Birmingham City (Cha
+ mpionship)\nNorwich City vs Wrexham (Championship)\nPortsmouth vs West Br
+ omwich Albion (Championship)\nStoke City vs Queens Park Rangers (Champion
+ ship)\nWolverhampton Wanderers vs Southampton (Championship)\nPeterboroug
+ h United vs Oxford United (League One)\nTranmere Rovers vs Salford City (
+ League Two)\nWalsall vs Crawley Town (League Two)\nAberdeen vs Dundee Uni
+ ted (Scottish Premiership)\nCeltic vs St Johnstone (Scottish Premiership)
+ \nDundee vs Falkirk (Scottish Premiership)\nMotherwell vs Kilmarnock (Sco
+ ttish Premiership)\nGreenock Morton vs Inverness Caledonian Thistle (Scot
+ tish Championship)\nPartick Thistle vs Dunfermline Athletic (Scottish Cha
+ mpionship)\nQueen's Park vs Arbroath (Scottish Championship)\nStenhousemu
+ ir vs Ayr United (Scottish Championship)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 21 kick-offs: Championship\, League One\, League Two\, Pre
+ mier League\, Scottish Championship\, Scottish Premiership
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261205T151500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T151500Z
+DTEND:20261205T170500Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Rayo Vallecano vs Levante (La Liga)\nCD Sabadell vs Eibar (La 
+ Liga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261205T153000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T153000Z
+DTEND:20261205T172000Z
+SUMMARY:⚽ 2 kick-offs: Eredivisie\, Primeira Liga
+DESCRIPTION:Willem II vs Feyenoord Rotterdam (Eredivisie)\nC.D. Nacional v
+ s Benfica (Primeira Liga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Eredivisie\, Primeira Liga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261205T161500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T161500Z
+DTEND:20261205T180500Z
+SUMMARY:⚽ 2 kick-offs: Ligue 1\, Serie B
+DESCRIPTION:Lille vs AJ Auxerre (Ligue 1)\nPadova vs Vicenza (Serie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Ligue 1\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875023@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T170000Z
+DTEND:20261205T185000Z
+SUMMARY:⚽ Frosinone vs Internazionale
+DESCRIPTION:Serie A
+LOCATION:Stadio Benito Stirpe
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Frosinone vs Internazionale
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261205T173000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T173000Z
+DTEND:20261205T192000Z
+SUMMARY:⚽ 5 kick-offs: Bundesliga\, La Liga\, La Liga 2\, Premier League
+ \, Scottish Premiership
+DESCRIPTION:Nottingham Forest vs Brighton & Hove Albion (Premier League)\n
+ Villarreal vs Real Sociedad (La Liga)\nFC Andorra vs Real Oviedo (La Liga
+  2)\nEintracht Frankfurt vs Werder Bremen (Bundesliga)\nSt Mirren vs Hear
+ t of Midlothian (Scottish Premiership)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 5 kick-offs: Bundesliga\, La Liga\, La Liga 2\, Premier Le
+ ague\, Scottish Premiership
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875523@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T174500Z
+DTEND:20261205T193500Z
+SUMMARY:⚽ Sparta Rotterdam vs NEC Nijmegen
+DESCRIPTION:Eredivisie
+LOCATION:Sparta-Stadion Het Kasteel
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Sparta Rotterdam vs NEC Nijmegen
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885377@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T180000Z
+DTEND:20261205T195000Z
+SUMMARY:⚽ Santa Clara vs FC Porto
+DESCRIPTION:Primeira Liga
+LOCATION:Estádio de São Miguel
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Santa Clara vs FC Porto
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401899515@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T183000Z
+DTEND:20261205T202000Z
+SUMMARY:⚽ Juve Stabia vs Benevento
+DESCRIPTION:Serie B
+LOCATION:Romeo Menti di Castellammare
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Juve Stabia vs Benevento
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875527@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T190000Z
+DTEND:20261205T205000Z
+SUMMARY:⚽ AZ Alkmaar vs PSV Eindhoven
+DESCRIPTION:Eredivisie
+LOCATION:AFAS Stadion
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ AZ Alkmaar vs PSV Eindhoven
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885036@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T193000Z
+DTEND:20261205T212000Z
+SUMMARY:⚽ Hannover 96 vs Hertha Berlin
+DESCRIPTION:2. Bundesliga
+LOCATION:HDI Arena
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Hannover 96 vs Hertha Berlin
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261205T194500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T194500Z
+DTEND:20261205T213500Z
+SUMMARY:⚽ 5 kick-offs: Ligue 1\, Serie A
+DESCRIPTION:AS Monaco vs Angers (Ligue 1)\nLens vs Le Havre AC (Ligue 1)\n
+ Paris FC vs Le Mans (Ligue 1)\nStrasbourg vs Lorient (Ligue 1)\nNapoli vs
+  Lecce (Serie A)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 5 kick-offs: Ligue 1\, Serie A
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261205T200000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T200000Z
+DTEND:20261205T215000Z
+SUMMARY:⚽ 4 kick-offs: Eredivisie\, La Liga\, La Liga 2\, Premier League
+DESCRIPTION:Brentford vs Manchester City (Premier League)\nBarcelona vs Ce
+ lta Vigo (La Liga)\nTenerife vs Eldense (La Liga 2)\nFortuna Sittard vs P
+ EC Zwolle (Eredivisie)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 4 kick-offs: Eredivisie\, La Liga\, La Liga 2\, Premier Le
+ ague
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885382@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261205T203000Z
+DTEND:20261205T222000Z
+SUMMARY:⚽ Braga vs Arouca
+DESCRIPTION:Primeira Liga
+LOCATION:Estádio Municipal de Braga
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Braga vs Arouca
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875524@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T111500Z
+DTEND:20261206T130500Z
+SUMMARY:⚽ Heerenveen vs SC Cambuur
+DESCRIPTION:Eredivisie
+LOCATION:Abe Lenstra Stadion
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Heerenveen vs SC Cambuur
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875017@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T113000Z
+DTEND:20261206T132000Z
+SUMMARY:⚽ Genoa vs Torino
+DESCRIPTION:Serie A
+LOCATION:Stadio Luigi Ferraris
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Genoa vs Torino
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401880122@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T120000Z
+DTEND:20261206T135000Z
+SUMMARY:⚽ Burnley vs Preston North End
+DESCRIPTION:Championship
+LOCATION:Turf Moor
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Burnley vs Preston North End
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261206T123000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T123000Z
+DTEND:20261206T142000Z
+SUMMARY:⚽ 3 kick-offs: 2. Bundesliga
+DESCRIPTION:St. Pauli vs 1. FC Heidenheim 1846 (2. Bundesliga)\nSV Darmsta
+ dt 98 vs TSV Eintracht Braunschweig (2. Bundesliga)\nVfL Wolfsburg vs 1. 
+ FC Magdeburg (2. Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: 2. Bundesliga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261206T130000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T130000Z
+DTEND:20261206T145000Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Osasuna vs Elche (La Liga)\nRC Celta Fortuna vs Mallorca (La L
+ iga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261206T133000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T133000Z
+DTEND:20261206T152000Z
+SUMMARY:⚽ 2 kick-offs: Eredivisie
+DESCRIPTION:Ajax Amsterdam vs FC Utrecht (Eredivisie)\nGo Ahead Eagles vs 
+ FC Twente (Eredivisie)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Eredivisie
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261206T140000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T140000Z
+DTEND:20261206T155000Z
+SUMMARY:⚽ 6 kick-offs: Ligue 1\, Premier League\, Serie A\, Serie B
+DESCRIPTION:Everton vs Fulham (Premier League)\nNewcastle United vs Sunder
+ land (Premier League)\nTroyes vs Lyon (Ligue 1)\nLazio vs Atalanta (Serie
+  A)\nCremonese vs Catanzaro (Serie B)\nUS Avellino vs Sudtirol (Serie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 6 kick-offs: Ligue 1\, Premier League\, Serie A\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401884711@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T143000Z
+DTEND:20261206T162000Z
+SUMMARY:⚽ Schalke 04 vs Borussia Dortmund
+DESCRIPTION:Bundesliga
+LOCATION:Veltins Arena
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Schalke 04 vs Borussia Dortmund
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261206T151500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T151500Z
+DTEND:20261206T170500Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Athletic Club vs Real Madrid (La Liga)\nCastellón vs Almería
+  (La Liga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261206T153000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T153000Z
+DTEND:20261206T172000Z
+SUMMARY:⚽ 2 kick-offs: Primeira Liga
+DESCRIPTION:Estrela vs Gil Vicente (Primeira Liga)\nRio Ave vs Casa Pia (P
+ rimeira Liga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Primeira Liga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875529@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T154500Z
+DTEND:20261206T173500Z
+SUMMARY:⚽ ADO Den Haag vs Excelsior
+DESCRIPTION:Eredivisie
+LOCATION:ADO Den Haag Stadium
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ ADO Den Haag vs Excelsior
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261206T161500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T161500Z
+DTEND:20261206T180500Z
+SUMMARY:⚽ 2 kick-offs: Ligue 1\, Serie B
+DESCRIPTION:Stade Rennais vs Brest (Ligue 1)\nHellas Verona vs Palermo (Se
+ rie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Ligue 1\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261206T163000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T163000Z
+DTEND:20261206T182000Z
+SUMMARY:⚽ 2 kick-offs: Bundesliga\, Premier League
+DESCRIPTION:Tottenham Hotspur vs Arsenal (Premier League)\nSV Elversberg v
+ s VfB Stuttgart (Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Bundesliga\, Premier League
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875006@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T170000Z
+DTEND:20261206T185000Z
+SUMMARY:⚽ Juventus vs Udinese
+DESCRIPTION:Serie A
+LOCATION:Allianz Stadium
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Juventus vs Udinese
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261206T173000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T173000Z
+DTEND:20261206T192000Z
+SUMMARY:⚽ 3 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Getafe vs Valencia (La Liga)\nCeuta vs Albacete (La Liga 2)\nS
+ porting Gijón vs Granada (La Liga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885381@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T180000Z
+DTEND:20261206T195000Z
+SUMMARY:⚽ Estoril vs Vitória de Guimaraes
+DESCRIPTION:Primeira Liga
+LOCATION:Estádio António Coimbra da Mota
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Estoril vs Vitória de Guimaraes
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401899510@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T183000Z
+DTEND:20261206T202000Z
+SUMMARY:⚽ Virtus Entella vs Empoli
+DESCRIPTION:Serie B
+LOCATION:Comunale Aldo Gastaldi
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Virtus Entella vs Empoli
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261206T194500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T194500Z
+DTEND:20261206T213500Z
+SUMMARY:⚽ 2 kick-offs: Ligue 1\, Serie A
+DESCRIPTION:Marseille vs Nice (Ligue 1)\nAC Milan vs Parma (Serie A)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Ligue 1\, Serie A
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261206T200000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T200000Z
+DTEND:20261206T215000Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Atlético Madrid vs Real Betis (La Liga)\nGirona vs Real Valla
+ dolid (La Liga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885380@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261206T203000Z
+DTEND:20261206T222000Z
+SUMMARY:⚽ FC Famalicao vs Académico de Viseu
+DESCRIPTION:Primeira Liga
+LOCATION:Estádio Municipal 22 de Junho
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ FC Famalicao vs Académico de Viseu
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401882293@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261207T151500Z
+DTEND:20261207T170500Z
+SUMMARY:⚽ Burgos vs Cádiz
+DESCRIPTION:La Liga 2
+LOCATION:Estadio Municipal de El Plantío
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Burgos vs Cádiz
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261207T173000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261207T173000Z
+DTEND:20261207T192000Z
+SUMMARY:⚽ 2 kick-offs: La Liga 2\, Serie A
+DESCRIPTION:Córdoba vs Las Palmas (La Liga 2)\nVenezia vs Sassuolo (Serie
+  A)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga 2\, Serie A
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875107@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261207T194500Z
+DTEND:20261207T213500Z
+SUMMARY:⚽ Fiorentina vs Cagliari
+DESCRIPTION:Serie A
+LOCATION:Stadio Artemio Franchi
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Fiorentina vs Cagliari
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261207T200000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261207T200000Z
+DTEND:20261207T215000Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, Scottish Premiership
+DESCRIPTION:Sevilla vs Málaga (La Liga)\nHibernian vs Rangers (Scottish P
+ remiership)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, Scottish Premiership
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885384@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261207T201500Z
+DTEND:20261207T220500Z
+SUMMARY:⚽ Alverca vs Moreirense
+DESCRIPTION:Primeira Liga
+LOCATION:Complexo Desportivo FC Alverca
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Alverca vs Moreirense
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401899507@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261208T113000Z
+DTEND:20261208T132000Z
+SUMMARY:⚽ Benevento vs Padova
+DESCRIPTION:Serie B
+LOCATION:Stadio Ciro Vigorito
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Benevento vs Padova
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261208T140000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261208T140000Z
+DTEND:20261208T155000Z
+SUMMARY:⚽ 2 kick-offs: Serie B
+DESCRIPTION:Carrarese vs Pisa (Serie B)\nVicenza vs Mantova (Serie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401899508@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261208T161500Z
+DTEND:20261208T180500Z
+SUMMARY:⚽ Ascoli vs Juve Stabia
+DESCRIPTION:Serie B
+LOCATION:Stadio Cino e Lillo Del Duca
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Ascoli vs Juve Stabia
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401899500@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261208T183000Z
+DTEND:20261208T202000Z
+SUMMARY:⚽ Sampdoria vs Modena
+DESCRIPTION:Serie B
+LOCATION:Stadio Luigi Ferraris
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Sampdoria vs Modena
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261208T194500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261208T194500Z
+DTEND:20261208T213500Z
+SUMMARY:⚽ 6 kick-offs: Championship
+DESCRIPTION:Blackburn Rovers vs Norwich City (Championship)\nMillwall vs S
+ heffield United (Championship)\nQueens Park Rangers vs Wolverhampton Wand
+ erers (Championship)\nSwansea City vs Bolton Wanderers (Championship)\nWe
+ st Bromwich Albion vs Cardiff City (Championship)\nWrexham vs Charlton At
+ hletic (Championship)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 6 kick-offs: Championship
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261208T200000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261208T200000Z
+DTEND:20261208T215000Z
+SUMMARY:⚽ 2 kick-offs: Championship
+DESCRIPTION:Birmingham City vs Watford (Championship)\nWest Ham United vs 
+ Middlesbrough (Championship)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Championship
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401899503@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261209T180000Z
+DTEND:20261209T195000Z
+SUMMARY:⚽ Hellas Verona vs US Avellino
+DESCRIPTION:Serie B
+LOCATION:Stadio Marcantonio Bentegodi
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Hellas Verona vs US Avellino
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261209T190000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261209T190000Z
+DTEND:20261209T205000Z
+SUMMARY:⚽ 5 kick-offs: La Liga\, Serie B
+DESCRIPTION:Rayo Vallecano vs Athletic Club (La Liga)\nArezzo vs Cesena (S
+ erie B)\nCatanzaro vs Virtus Entella (Serie B)\nEmpoli vs Sudtirol (Serie
+  B)\nPalermo vs Cremonese (Serie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 5 kick-offs: La Liga\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261209T194500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261209T194500Z
+DTEND:20261209T213500Z
+SUMMARY:⚽ 3 kick-offs: Championship
+DESCRIPTION:Derby County vs Bristol City (Championship)\nLincoln City vs S
+ toke City (Championship)\nPreston North End vs Portsmouth (Championship)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: Championship
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261209T200000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261209T200000Z
+DTEND:20261209T215000Z
+SUMMARY:⚽ 4 kick-offs: Championship\, La Liga 2
+DESCRIPTION:Southampton vs Burnley (Championship)\nCastellón vs Eibar (La
+  Liga 2)\nFC Andorra vs Mallorca (La Liga 2)\nGranada vs Tenerife (La Lig
+ a 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 4 kick-offs: Championship\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401880702@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261210T200000Z
+DTEND:20261210T215000Z
+SUMMARY:⚽ Leicester City vs Sheffield Wednesday
+DESCRIPTION:League One
+LOCATION:King Power Stadium
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Leicester City vs Sheffield Wednesday
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261211T173000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261211T173000Z
+DTEND:20261211T192000Z
+SUMMARY:⚽ 2 kick-offs: 2. Bundesliga
+DESCRIPTION:1. FC Magdeburg vs 1. FC Nürnberg (2. Bundesliga)\nArminia Bi
+ elefeld vs Kaiserslautern (2. Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: 2. Bundesliga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261211T193000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261211T193000Z
+DTEND:20261211T212000Z
+SUMMARY:⚽ 3 kick-offs: Bundesliga\, La Liga 2\, Scottish Championship
+DESCRIPTION:Almería vs Albacete (La Liga 2)\nHamburg SV vs Schalke 04 (Bu
+ ndesliga)\nArbroath vs Partick Thistle (Scottish Championship)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: Bundesliga\, La Liga 2\, Scottish Championshi
+ p
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261211T194500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261211T194500Z
+DTEND:20261211T213500Z
+SUMMARY:⚽ 2 kick-offs: Ligue 1\, Serie A
+DESCRIPTION:AJ Auxerre vs Toulouse (Ligue 1)\nUdinese vs Frosinone (Serie 
+ A)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Ligue 1\, Serie A
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261211T200000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261211T200000Z
+DTEND:20261211T215000Z
+SUMMARY:⚽ 2 kick-offs: Championship\, La Liga
+DESCRIPTION:Bolton Wanderers vs Wrexham (Championship)\nElche vs Sevilla (
+ La Liga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Championship\, La Liga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885375@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261211T201500Z
+DTEND:20261211T220500Z
+SUMMARY:⚽ Académico de Viseu vs Arouca
+DESCRIPTION:Primeira Liga
+LOCATION:Estádio do Fontelo
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Académico de Viseu vs Arouca
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261212T120000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T120000Z
+DTEND:20261212T135000Z
+SUMMARY:⚽ 3 kick-offs: 2. Bundesliga
+DESCRIPTION:Hertha Berlin vs SV Darmstadt 98 (2. Bundesliga)\nHolstein Kie
+ l vs Hannover 96 (2. Bundesliga)\nTSV Eintracht Braunschweig vs Karlsruhe
+ r SC (2. Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: 2. Bundesliga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261212T123000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T123000Z
+DTEND:20261212T142000Z
+SUMMARY:⚽ 7 kick-offs: Championship\, League One\, League Two
+DESCRIPTION:Preston North End vs Middlesbrough (Championship)\nQueens Park
+  Rangers vs Watford (Championship)\nStoke City vs West Bromwich Albion (C
+ hampionship)\nBurton Albion vs Reading (League One)\nStevenage vs Stockpo
+ rt County (League One)\nChesterfield vs Grimsby Town (League Two)\nTranme
+ re Rovers vs York City (League Two)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 7 kick-offs: Championship\, League One\, League Two
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261212T130000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T130000Z
+DTEND:20261212T145000Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Levante vs Alavés (La Liga)\nLeganés vs Ceuta (La Liga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261212T140000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T140000Z
+DTEND:20261212T155000Z
+SUMMARY:⚽ 4 kick-offs: Serie A\, Serie B
+DESCRIPTION:Cagliari vs Venezia (Serie A)\nJuve Stabia vs Padova (Serie B)
+ \nMantova vs Benevento (Serie B)\nPisa vs Ascoli (Serie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 4 kick-offs: Serie A\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261212T143000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T143000Z
+DTEND:20261212T162000Z
+SUMMARY:⚽ 4 kick-offs: Bundesliga
+DESCRIPTION:Borussia Dortmund vs FC Augsburg (Bundesliga)\nFC Cologne vs R
+ B Leipzig (Bundesliga)\nSC Paderborn 07 vs SV Elversberg (Bundesliga)\nVf
+ B Stuttgart vs 1. FC Union Berlin (Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 4 kick-offs: Bundesliga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261212T150000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T150000Z
+DTEND:20261212T165000Z
+SUMMARY:⚽ 36 kick-offs: Championship\, League One\, League Two\, Premier
+  League\, Scottish Championship\, Scottish Premiership
+DESCRIPTION:Fulham vs Brentford (Premier League)\nIpswich Town vs Newcastl
+ e United (Premier League)\nLiverpool vs Leeds United (Premier League)\nBl
+ ackburn Rovers vs Derby County (Championship)\nCardiff City vs Southampto
+ n (Championship)\nCharlton Athletic vs Swansea City (Championship)\nPorts
+ mouth vs Birmingham City (Championship)\nSheffield United vs Burnley (Cha
+ mpionship)\nWest Ham United vs Bristol City (Championship)\nWolverhampton
+  Wanderers vs Millwall (Championship)\nBradford City vs AFC Wimbledon (Le
+ ague One)\nDoncaster Rovers vs Bromley (League One)\nHuddersfield Town vs
+  Leyton Orient (League One)\nLuton Town vs Wigan Athletic (League One)\nM
+ ansfield Town vs Wycombe Wanderers (League One)\nMilton Keynes Dons vs Ca
+ mbridge United (League One)\nNotts County vs Plymouth Argyle (League One)
+ \nOxford United vs Blackpool (League One)\nPeterborough United vs Barnsle
+ y (League One)\nBarnet vs Northampton Town (League Two)\nBristol Rovers v
+ s Accrington Stanley (League Two)\nCheltenham Town vs Crewe Alexandra (Le
+ ague Two)\nCrawley Town vs Newport County (League Two)\nExeter City vs Ro
+ chdale (League Two)\nFleetwood Town vs Swindon Town (League Two)\nOldham 
+ Athletic vs Gillingham (League Two)\nRotherham United vs Walsall (League 
+ Two)\nSalford City vs Colchester United (League Two)\nShrewsbury Town vs 
+ Port Vale (League Two)\nDundee United vs St Mirren (Scottish Premiership)
+ \nFalkirk vs Aberdeen (Scottish Premiership)\nKilmarnock vs Dundee (Scott
+ ish Premiership)\nAyr United vs Livingston (Scottish Championship)\nDunfe
+ rmline Athletic vs Stenhousemuir (Scottish Championship)\nInverness Caled
+ onian Thistle vs Queen's Park (Scottish Championship)\nRaith Rovers vs Gr
+ eenock Morton (Scottish Championship)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 36 kick-offs: Championship\, League One\, League Two\, Pre
+ mier League\, Scottish Championship\, Scottish Premiership
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261212T151500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T151500Z
+DTEND:20261212T170500Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Villarreal vs Rayo Vallecano (La Liga)\nCádiz vs CD Sabadell 
+ (La Liga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261212T153000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T153000Z
+DTEND:20261212T172000Z
+SUMMARY:⚽ 2 kick-offs: Eredivisie\, Primeira Liga
+DESCRIPTION:FC Utrecht vs Fortuna Sittard (Eredivisie)\nEstoril vs Santa C
+ lara (Primeira Liga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Eredivisie\, Primeira Liga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261212T161500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T161500Z
+DTEND:20261212T180500Z
+SUMMARY:⚽ 2 kick-offs: Ligue 1\, Serie B
+DESCRIPTION:Paris Saint-Germain vs Paris FC (Ligue 1)\nCesena vs Palermo (
+ Serie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Ligue 1\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874982@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T170000Z
+DTEND:20261212T185000Z
+SUMMARY:⚽ Lecce vs Sassuolo
+DESCRIPTION:Serie A
+LOCATION:Via Del Mare
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Lecce vs Sassuolo
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261212T173000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T173000Z
+DTEND:20261212T192000Z
+SUMMARY:⚽ 4 kick-offs: Bundesliga\, La Liga\, La Liga 2\, Premier League
+DESCRIPTION:Manchester City vs Chelsea (Premier League)\nMálaga vs Barcel
+ ona (La Liga)\nReal Oviedo vs Real Sociedad II (La Liga 2)\nBorussia Mön
+ chengladbach vs Eintracht Frankfurt (Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 4 kick-offs: Bundesliga\, La Liga\, La Liga 2\, Premier Le
+ ague
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875513@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T174500Z
+DTEND:20261212T193500Z
+SUMMARY:⚽ Heerenveen vs Go Ahead Eagles
+DESCRIPTION:Eredivisie
+LOCATION:Abe Lenstra Stadion
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Heerenveen vs Go Ahead Eagles
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885371@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T180000Z
+DTEND:20261212T195000Z
+SUMMARY:⚽ Maritimo vs Rio Ave
+DESCRIPTION:Primeira Liga
+LOCATION:Estádio do Marítimo
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Maritimo vs Rio Ave
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401899492@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T183000Z
+DTEND:20261212T202000Z
+SUMMARY:⚽ Sampdoria vs Vicenza
+DESCRIPTION:Serie B
+LOCATION:Stadio Luigi Ferraris
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Sampdoria vs Vicenza
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885027@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T193000Z
+DTEND:20261212T212000Z
+SUMMARY:⚽ Dynamo Dresden vs Energie Cottbus
+DESCRIPTION:2. Bundesliga
+LOCATION:Rudolf Harbig Stadium
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Dynamo Dresden vs Energie Cottbus
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261212T194500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T194500Z
+DTEND:20261212T213500Z
+SUMMARY:⚽ 5 kick-offs: Ligue 1\, Serie A
+DESCRIPTION:Angers vs Strasbourg (Ligue 1)\nBrest vs Troyes (Ligue 1)\nLe 
+ Havre AC vs Le Mans (Ligue 1)\nNice vs Lens (Ligue 1)\nComo vs Bologna (S
+ erie A)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 5 kick-offs: Ligue 1\, Serie A
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261212T200000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T200000Z
+DTEND:20261212T215000Z
+SUMMARY:⚽ 3 kick-offs: Eredivisie\, La Liga\, La Liga 2
+DESCRIPTION:Real Betis vs Racing Santander (La Liga)\nLas Palmas vs RC Cel
+ ta Fortuna (La Liga 2)\nPEC Zwolle vs Excelsior (Eredivisie)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: Eredivisie\, La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885372@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261212T203000Z
+DTEND:20261212T222000Z
+SUMMARY:⚽ Gil Vicente vs Sporting CP
+DESCRIPTION:Primeira Liga
+LOCATION:Estádio Cidade de Barcelos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Gil Vicente vs Sporting CP
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875514@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T111500Z
+DTEND:20261213T130500Z
+SUMMARY:⚽ PSV Eindhoven vs Telstar
+DESCRIPTION:Eredivisie
+LOCATION:Philips Stadion
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ PSV Eindhoven vs Telstar
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875007@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T113000Z
+DTEND:20261213T132000Z
+SUMMARY:⚽ Lazio vs AS Roma
+DESCRIPTION:Serie A
+LOCATION:Olimpico
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Lazio vs AS Roma
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261213T123000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T123000Z
+DTEND:20261213T142000Z
+SUMMARY:⚽ 3 kick-offs: 2. Bundesliga
+DESCRIPTION:SpVgg Greuther Fürth vs VfL Wolfsburg (2. Bundesliga)\nVfL Bo
+ chum vs 1. FC Heidenheim 1846 (2. Bundesliga)\nVfL Osnabruck vs St. Pauli
+  (2. Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: 2. Bundesliga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261213T130000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T130000Z
+DTEND:20261213T145000Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Atlético Madrid vs Valencia (La Liga)\nEibar vs Sporting Gij
+ ón (La Liga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261213T133000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T133000Z
+DTEND:20261213T152000Z
+SUMMARY:⚽ 2 kick-offs: Eredivisie
+DESCRIPTION:FC Groningen vs Feyenoord Rotterdam (Eredivisie)\nWillem II vs
+  ADO Den Haag (Eredivisie)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Eredivisie
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261213T140000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T140000Z
+DTEND:20261213T155000Z
+SUMMARY:⚽ 9 kick-offs: Championship\, Ligue 1\, Premier League\, Serie A
+ \, Serie B
+DESCRIPTION:Arsenal vs AFC Bournemouth (Premier League)\nBrighton & Hove A
+ lbion vs Everton (Premier League)\nSunderland vs Nottingham Forest (Premi
+ er League)\nLincoln City vs Norwich City (Championship)\nLorient vs Lille
+  (Ligue 1)\nInternazionale vs Torino (Serie A)\nCremonese vs Carrarese (S
+ erie B)\nSudtirol vs Hellas Verona (Serie B)\nVirtus Entella vs Arezzo (S
+ erie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 9 kick-offs: Championship\, Ligue 1\, Premier League\, Ser
+ ie A\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401884706@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T143000Z
+DTEND:20261213T162000Z
+SUMMARY:⚽ Mainz vs SC Freiburg
+DESCRIPTION:Bundesliga
+LOCATION:MEWA ARENA
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Mainz vs SC Freiburg
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878311@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T150000Z
+DTEND:20261213T165000Z
+SUMMARY:⚽ Heart of Midlothian vs Motherwell
+DESCRIPTION:Scottish Premiership
+LOCATION:Tynecastle Park
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Heart of Midlothian vs Motherwell
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261213T151500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T151500Z
+DTEND:20261213T170500Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Deportivo vs Athletic Club (La Liga)\nGranada vs Girona (La Li
+ ga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261213T153000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T153000Z
+DTEND:20261213T172000Z
+SUMMARY:⚽ 2 kick-offs: Primeira Liga
+DESCRIPTION:Casa Pia vs C.D. Nacional (Primeira Liga)\nMoreirense vs FC Fa
+ malicao (Primeira Liga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Primeira Liga
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401875519@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T154500Z
+DTEND:20261213T173500Z
+SUMMARY:⚽ AZ Alkmaar vs NEC Nijmegen
+DESCRIPTION:Eredivisie
+LOCATION:AFAS Stadion
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ AZ Alkmaar vs NEC Nijmegen
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261213T161500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T161500Z
+DTEND:20261213T180500Z
+SUMMARY:⚽ 2 kick-offs: Ligue 1\, Serie B
+DESCRIPTION:Stade Rennais vs AS Monaco (Ligue 1)\nUS Avellino vs Empoli (S
+ erie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Ligue 1\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261213T163000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T163000Z
+DTEND:20261213T182000Z
+SUMMARY:⚽ 2 kick-offs: Bundesliga\, Premier League
+DESCRIPTION:Coventry City vs Aston Villa (Premier League)\nTSG Hoffenheim 
+ vs Bayern Munich (Bundesliga)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Bundesliga\, Premier League
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874761@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T170000Z
+DTEND:20261213T185000Z
+SUMMARY:⚽ Parma vs Fiorentina
+DESCRIPTION:Serie A
+LOCATION:Ennio Tardini
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Parma vs Fiorentina
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261213T173000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T173000Z
+DTEND:20261213T192000Z
+SUMMARY:⚽ 3 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Real Sociedad vs Getafe (La Liga)\nCórdoba vs Castellón (La 
+ Liga 2)\nMallorca vs Burgos (La Liga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 3 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885367@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T180000Z
+DTEND:20261213T195000Z
+SUMMARY:⚽ Vitória de Guimaraes vs Alverca
+DESCRIPTION:Primeira Liga
+LOCATION:Estádio D. Afonso Henriques
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ Vitória de Guimaraes vs Alverca
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261213T183000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T183000Z
+DTEND:20261213T202000Z
+SUMMARY:⚽ 2 kick-offs: Bundesliga\, Serie B
+DESCRIPTION:Werder Bremen vs Bayer Leverkusen (Bundesliga)\nModena vs Cata
+ nzaro (Serie B)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Bundesliga\, Serie B
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261213T190000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T190000Z
+DTEND:20261213T205000Z
+SUMMARY:⚽ 2 kick-offs: Eredivisie\, Premier League
+DESCRIPTION:Crystal Palace vs Manchester United (Premier League)\nAjax Ams
+ terdam vs SC Cambuur (Eredivisie)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Eredivisie\, Premier League
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261213T194500Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T194500Z
+DTEND:20261213T213500Z
+SUMMARY:⚽ 2 kick-offs: Ligue 1\, Serie A
+DESCRIPTION:Lyon vs Marseille (Ligue 1)\nNapoli vs AC Milan (Serie A)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: Ligue 1\, Serie A
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slot-20261213T200000Z@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T200000Z
+DTEND:20261213T215000Z
+SUMMARY:⚽ 2 kick-offs: La Liga\, La Liga 2
+DESCRIPTION:Real Madrid vs Osasuna (La Liga)\nReal Valladolid vs Tenerife 
+ (La Liga 2)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ 2 kick-offs: La Liga\, La Liga 2
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885369@kickoff-calendar
+DTSTAMP:20261129T131728Z
+DTSTART:20261213T203000Z
+DTEND:20261213T222000Z
+SUMMARY:⚽ FC Porto vs Estrela
+DESCRIPTION:Primeira Liga
+LOCATION:Estádio do Dragão
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚽ FC Porto vs Estrela
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR

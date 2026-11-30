@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kick-off alerts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--pitch:#0f5b33;--line:#e8f5ec;--ink:light-dark(#10231a,#e7f2ea);--bg:light-dark(#f4f8f5,#0b1510);--card:light-dark(#fff,#13221a);--mute:light-dark(#5a6e62,#9db3a5);--edge:light-dark(#dbe6de,#22352a);--go:#ffd23f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif}
+header{background:var(--pitch);color:var(--line);padding:36px 20px 30px;position:relative;overflow:hidden}
+header svg{position:absolute;inset:0;width:100%;height:100%;opacity:.18}
+header>div{position:relative;max-width:640px;margin:0 auto}
+h1{font:700 44px/1.05 "Barlow Condensed",sans-serif;margin:0 0 10px;text-wrap:balance}
+header p{margin:0;max-width:34em}
+main{max-width:640px;margin:0 auto;padding:24px 20px 48px}
+.main-btn{display:block;background:var(--go);color:#10231a;text-decoration:none;text-align:center;font:700 22px/1.2 "Barlow Condensed",sans-serif;padding:18px;border-radius:14px;margin:-48px 0 10px;position:relative;box-shadow:0 6px 18px rgb(0 0 0/.18)}
+.sub{color:var(--mute);font-size:14px;text-align:center;margin:0 0 28px}
+h2{font:600 24px/1.1 "Barlow Condensed",sans-serif;margin:32px 0 6px}
+ol{padding-left:1.3em}li{margin:6px 0}
+.list{background:var(--card);border:1px solid var(--edge);border-radius:14px;overflow:hidden}
+.list a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 16px;min-height:48px;color:inherit;text-decoration:none;border-top:1px solid var(--edge)}
+.list a:first-child{border-top:0}
+.list a span:last-child{color:var(--pitch);font-weight:500;white-space:nowrap}
+@media(prefers-color-scheme:dark){.list a span:last-child{color:#7fd6a2}}
+.note{color:var(--mute);font-size:14px}
+code{font-size:14px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<header>
+  <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2">
+    <rect x="10" y="10" width="380" height="180"/><line x1="200" y1="10" x2="200" y2="190"/><circle cx="200" cy="100" r="34"/>
+    <rect x="10" y="55" width="50" height="90"/><rect x="340" y="55" width="50" height="90"/>
+  </svg>
+  <div>
+    <h1>Get pinged at every kick-off</h1>
+    <p>18 leagues, from the Premier League to League Two, plus Scotland, Europe, Brazil, Mexico and MLS. Subscribe once and your iPhone Calendar alerts you as each match starts. The fixtures update every 3 hours.</p>
+  </div>
+</header>
+<main>
+  <a class="main-btn" id="all" href="all.ics">Subscribe to all 18 leagues</a>
+  <p class="sub">Matches that start at the same time share one alert.</p>
+
+  <h2>On your iPhone</h2>
+  <ol>
+    <li>Open this page in <b>Safari</b> and tap the yellow button.</li>
+    <li>Tap <b>Subscribe</b>, then make sure <b>Remove Alerts</b> is <b>off</b>, and tap <b>Done</b>.</li>
+    <li>Check <b>Settings › Notifications › Calendar</b> is allowed.</li>
+  </ol>
+  <p class="note">To remove it later, go to Settings › Calendar › Accounts › Subscribed Calendars.</p>
+
+  <h2>Or only the leagues you want</h2>
+  <p class="note">Each match gets its own alert. Subscribe to as many as you like, but not as well as the all-leagues button, or you'll get two alerts for each match.</p>
+  <div class="list" id="leagues"></div>
+
+  <h2>Every match, one alert each</h2>
+  <div class="list"><a id="every" href="every-match.ics"><span>All 18 leagues, one alert per match</span><span>Subscribe</span></a></div>
+
+  <p class="note" style="margin-top:32px">Fixtures come from ESPN's public scores feed and cover the next 14 days. Postponed matches drop out at the next update.</p>
+</main>
+<script>
+{
+  const leagues = [["eng.1","Premier League"],["eng.2","Championship"],["eng.3","League One"],["eng.4","League Two"],["sco.1","Scottish Premiership"],["sco.2","Scottish Championship"],["esp.1","La Liga"],["esp.2","La Liga 2"],["ger.1","Bundesliga"],["ger.2","2. Bundesliga"],["ita.1","Serie A"],["ita.2","Serie B"],["fra.1","Ligue 1"],["por.1","Primeira Liga"],["ned.1","Eredivisie"],["bra.1","Brasileirão Série A"],["mex.1","Liga MX"],["usa.1","MLS"]];
+  // webcal:// makes iPhone offer "Subscribe" (auto-updating) instead of a one-off import.
+  const base = "webcal://" + location.host + location.pathname.replace(/[^/]*$/, "");
+  const link = f => location.protocol === "https:" ? base + f : f;
+  document.getElementById("leagues").innerHTML = leagues.map(([id, name]) =>
+    `<a href="${link(id + ".ics")}"><span>${name}</span><span>Subscribe</span></a>`).join("");
+  document.getElementById("all").href = link("all.ics");
+  document.getElementById("every").href = link("every-match.ics");
+}
+</script>
+</body>
+</html>
