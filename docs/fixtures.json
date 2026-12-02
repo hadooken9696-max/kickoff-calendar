@@ -1,61 +1,5 @@
 [
 {
-"id": "401875095",
-"league": "ita.1",
-"title": "Lecce vs Atalanta",
-"start": "2026-11-30T17:30:00+00:00",
-"venue": "Via Del Mare",
-"tbd": false
-},
-{
-"id": "401883303",
-"league": "esp.2",
-"title": "Real Oviedo vs RC Celta Fortuna",
-"start": "2026-11-30T19:30:00+00:00",
-"venue": "Estadio Carlos Tartiere",
-"tbd": false
-},
-{
-"id": "401899526",
-"league": "ita.2",
-"title": "Catanzaro vs US Avellino",
-"start": "2026-11-30T19:30:00+00:00",
-"venue": "Stadio Nicola Ceravolo",
-"tbd": false
-},
-{
-"id": "401875019",
-"league": "ita.1",
-"title": "Cagliari vs AC Milan",
-"start": "2026-11-30T19:45:00+00:00",
-"venue": "Unipol Domus",
-"tbd": false
-},
-{
-"id": "401882792",
-"league": "esp.1",
-"title": "Espanyol vs Getafe",
-"start": "2026-11-30T20:00:00+00:00",
-"venue": "RCDE Stadium",
-"tbd": false
-},
-{
-"id": "401885386",
-"league": "por.1",
-"title": "Benfica vs FC Famalicao",
-"start": "2026-11-30T20:15:00+00:00",
-"venue": "Estádio da Luz",
-"tbd": false
-},
-{
-"id": "401885391",
-"league": "por.1",
-"title": "Casa Pia vs Braga",
-"start": "2026-11-30T20:15:00+00:00",
-"venue": "Estádio Municipal de Rio Maior",
-"tbd": false
-},
-{
 "id": "401880712",
 "league": "eng.3",
 "title": "Leyton Orient vs Peterborough United",
@@ -237,14 +181,6 @@
 "title": "Dunfermline Athletic vs Arbroath",
 "start": "2026-12-01T19:45:00+00:00",
 "venue": "KDM Group East End Park",
-"tbd": false
-},
-{
-"id": "401878541",
-"league": "sco.2",
-"title": "Greenock Morton vs Ayr United",
-"start": "2026-12-01T19:45:00+00:00",
-"venue": "Cappielow Park",
 "tbd": false
 },
 {
