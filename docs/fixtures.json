@@ -264,14 +264,6 @@
 "tbd": false
 },
 {
-"id": "401879210",
-"league": "eng.1",
-"title": "Manchester United vs Coventry City",
-"start": "2026-12-05T15:00:00+00:00",
-"venue": "Old Trafford",
-"tbd": false
-},
-{
 "id": "401880121",
 "league": "eng.2",
 "title": "Cardiff City vs Lincoln City",
@@ -453,6 +445,14 @@
 "title": "Padova vs Vicenza",
 "start": "2026-12-05T16:15:00+00:00",
 "venue": "Euganeo",
+"tbd": false
+},
+{
+"id": "401879210",
+"league": "eng.1",
+"title": "Manchester United vs Coventry City",
+"start": "2026-12-05T16:35:00+00:00",
+"venue": "Old Trafford",
 "tbd": false
 },
 {
