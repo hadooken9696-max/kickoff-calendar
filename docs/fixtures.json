@@ -1,93 +1,5 @@
 [
 {
-"id": "401885031",
-"league": "ger.2",
-"title": "Arminia Bielefeld vs Dynamo Dresden",
-"start": "2026-12-04T17:30:00+00:00",
-"venue": "SchücoArena",
-"tbd": false
-},
-{
-"id": "401885030",
-"league": "ger.2",
-"title": "Energie Cottbus vs VfL Osnabruck",
-"start": "2026-12-04T17:30:00+00:00",
-"venue": "Stadion Der Freundschaft",
-"tbd": false
-},
-{
-"id": "401875522",
-"league": "ned.1",
-"title": "Telstar vs FC Groningen",
-"start": "2026-12-04T19:00:00+00:00",
-"venue": "711 Stadion",
-"tbd": false
-},
-{
-"id": "401884718",
-"league": "ger.1",
-"title": "Bayern Munich vs SC Paderborn 07",
-"start": "2026-12-04T19:30:00+00:00",
-"venue": "Allianz Arena",
-"tbd": false
-},
-{
-"id": "401899511",
-"league": "ita.2",
-"title": "Pisa vs Sampdoria",
-"start": "2026-12-04T19:30:00+00:00",
-"venue": "Arena Garibaldi - Stadio Romeo Anconetani",
-"tbd": false
-},
-{
-"id": "401878515",
-"league": "sco.2",
-"title": "Livingston vs Raith Rovers",
-"start": "2026-12-04T19:30:00+00:00",
-"venue": "Tony Macaroni Arena",
-"tbd": false
-},
-{
-"id": "401876378",
-"league": "fra.1",
-"title": "Toulouse vs Paris Saint-Germain",
-"start": "2026-12-04T19:45:00+00:00",
-"venue": "Stadium Municipal de Toulouse",
-"tbd": false
-},
-{
-"id": "401874984",
-"league": "ita.1",
-"title": "Bologna vs AS Roma",
-"start": "2026-12-04T19:45:00+00:00",
-"venue": "Renato Dall'Ara",
-"tbd": false
-},
-{
-"id": "401880116",
-"league": "eng.2",
-"title": "Sheffield United vs West Ham United",
-"start": "2026-12-04T20:00:00+00:00",
-"venue": "Bramall Lane",
-"tbd": false
-},
-{
-"id": "401882786",
-"league": "esp.1",
-"title": "Alavés vs Espanyol",
-"start": "2026-12-04T20:00:00+00:00",
-"venue": "Mendizorrotza",
-"tbd": false
-},
-{
-"id": "401885376",
-"league": "por.1",
-"title": "Sporting CP vs Maritimo",
-"start": "2026-12-04T20:15:00+00:00",
-"venue": "Estádio José Alvalade",
-"tbd": false
-},
-{
 "id": "401885033",
 "league": "ger.2",
 "title": "1. FC Nürnberg vs VfL Bochum",
@@ -3101,6 +3013,310 @@
 "title": "Arouca vs Casa Pia",
 "start": "2026-12-19T20:30:00+00:00",
 "venue": "Estádio Municipal de Arouca",
+"tbd": false
+},
+{
+"id": "401875506",
+"league": "ned.1",
+"title": "NEC Nijmegen vs ADO Den Haag",
+"start": "2026-12-20T11:15:00+00:00",
+"venue": "Goffertstadion",
+"tbd": false
+},
+{
+"id": "401874836",
+"league": "ita.1",
+"title": "Fiorentina vs Bologna",
+"start": "2026-12-20T11:30:00+00:00",
+"venue": "Stadio Artemio Franchi",
+"tbd": false
+},
+{
+"id": "401878308",
+"league": "sco.1",
+"title": "Aberdeen vs Celtic",
+"start": "2026-12-20T12:00:00+00:00",
+"venue": "Pittodrie Stadium",
+"tbd": false
+},
+{
+"id": "401885018",
+"league": "ger.2",
+"title": "1. FC Heidenheim 1846 vs TSV Eintracht Braunschweig",
+"start": "2026-12-20T12:30:00+00:00",
+"venue": "Voith-Arena",
+"tbd": false
+},
+{
+"id": "401885017",
+"league": "ger.2",
+"title": "Hannover 96 vs Kaiserslautern",
+"start": "2026-12-20T12:30:00+00:00",
+"venue": "HDI Arena",
+"tbd": false
+},
+{
+"id": "401885016",
+"league": "ger.2",
+"title": "SV Darmstadt 98 vs SpVgg Greuther Fürth",
+"start": "2026-12-20T12:30:00+00:00",
+"venue": "Merck-Stadion am Böllenfalltor",
+"tbd": false
+},
+{
+"id": "401881215",
+"league": "eng.4",
+"title": "Colchester United vs Fleetwood Town",
+"start": "2026-12-20T13:00:00+00:00",
+"venue": "JobServe Community Stadium",
+"tbd": false
+},
+{
+"id": "401882759",
+"league": "esp.1",
+"title": "Rayo Vallecano vs Málaga",
+"start": "2026-12-20T13:00:00+00:00",
+"venue": "Estadio de Vallecas",
+"tbd": false
+},
+{
+"id": "401882287",
+"league": "esp.2",
+"title": "Albacete vs Mallorca",
+"start": "2026-12-20T13:00:00+00:00",
+"venue": "Carlos Belmonte",
+"tbd": false
+},
+{
+"id": "401875509",
+"league": "ned.1",
+"title": "Feyenoord Rotterdam vs FC Twente",
+"start": "2026-12-20T13:30:00+00:00",
+"venue": "De Kuip",
+"tbd": false
+},
+{
+"id": "401875504",
+"league": "ned.1",
+"title": "SC Cambuur vs FC Groningen",
+"start": "2026-12-20T13:30:00+00:00",
+"venue": "Kooi Stadium",
+"tbd": false
+},
+{
+"id": "401878739",
+"league": "eng.1",
+"title": "Brighton & Hove Albion vs Ipswich Town",
+"start": "2026-12-20T14:00:00+00:00",
+"venue": "American Express Stadium",
+"tbd": false
+},
+{
+"id": "401879198",
+"league": "eng.1",
+"title": "Nottingham Forest vs Everton",
+"start": "2026-12-20T14:00:00+00:00",
+"venue": "The City Ground",
+"tbd": false
+},
+{
+"id": "401878738",
+"league": "eng.1",
+"title": "Sunderland vs Crystal Palace",
+"start": "2026-12-20T14:00:00+00:00",
+"venue": "Stadium of Light",
+"tbd": false
+},
+{
+"id": "401874785",
+"league": "ita.1",
+"title": "Torino vs Cagliari",
+"start": "2026-12-20T14:00:00+00:00",
+"venue": "Stadio Olimpico Grande Torino",
+"tbd": false
+},
+{
+"id": "401875118",
+"league": "ita.1",
+"title": "Venezia vs Monza",
+"start": "2026-12-20T14:00:00+00:00",
+"venue": "Stadio Pier Luigi Penzo",
+"tbd": false
+},
+{
+"id": "401899486",
+"league": "ita.2",
+"title": "Catanzaro vs Arezzo",
+"start": "2026-12-20T14:00:00+00:00",
+"venue": "Stadio Nicola Ceravolo",
+"tbd": false
+},
+{
+"id": "401884697",
+"league": "ger.1",
+"title": "SC Freiburg vs VfB Stuttgart",
+"start": "2026-12-20T14:30:00+00:00",
+"venue": "Europa-Park Stadion",
+"tbd": false
+},
+{
+"id": "401878304",
+"league": "sco.1",
+"title": "Rangers vs Heart of Midlothian",
+"start": "2026-12-20T14:30:00+00:00",
+"venue": "Ibrox Stadium",
+"tbd": false
+},
+{
+"id": "401882764",
+"league": "esp.1",
+"title": "Celta Vigo vs Atlético Madrid",
+"start": "2026-12-20T15:15:00+00:00",
+"venue": "Balaidos",
+"tbd": false
+},
+{
+"id": "401883080",
+"league": "esp.2",
+"title": "Tenerife vs Real Oviedo",
+"start": "2026-12-20T15:15:00+00:00",
+"venue": "Estadio Heliodoro Rodríguez López",
+"tbd": false
+},
+{
+"id": "401885361",
+"league": "por.1",
+"title": "C.D. Nacional vs Moreirense",
+"start": "2026-12-20T15:30:00+00:00",
+"venue": "Estádio da Madeira",
+"tbd": false
+},
+{
+"id": "401875507",
+"league": "ned.1",
+"title": "Go Ahead Eagles vs Ajax Amsterdam",
+"start": "2026-12-20T15:45:00+00:00",
+"venue": "De Adelaarshorst",
+"tbd": false
+},
+{
+"id": "401899480",
+"league": "ita.2",
+"title": "Palermo vs Virtus Entella",
+"start": "2026-12-20T16:15:00+00:00",
+"venue": "Stadio Renzo Barbera",
+"tbd": false
+},
+{
+"id": "401879204",
+"league": "eng.1",
+"title": "Arsenal vs Manchester United",
+"start": "2026-12-20T16:30:00+00:00",
+"venue": "Emirates Stadium",
+"tbd": false
+},
+{
+"id": "401884694",
+"league": "ger.1",
+"title": "1. FC Union Berlin vs TSG Hoffenheim",
+"start": "2026-12-20T16:30:00+00:00",
+"venue": "Stadion An der Alten Försterei",
+"tbd": false
+},
+{
+"id": "401875045",
+"league": "ita.1",
+"title": "Genoa vs Udinese",
+"start": "2026-12-20T17:00:00+00:00",
+"venue": "Stadio Luigi Ferraris",
+"tbd": false
+},
+{
+"id": "401882766",
+"league": "esp.1",
+"title": "Alavés vs Elche",
+"start": "2026-12-20T17:30:00+00:00",
+"venue": "Mendizorrotza",
+"tbd": false
+},
+{
+"id": "401882761",
+"league": "esp.1",
+"title": "Getafe vs Levante",
+"start": "2026-12-20T17:30:00+00:00",
+"venue": "Estadio Coliseum",
+"tbd": false
+},
+{
+"id": "401883085",
+"league": "esp.2",
+"title": "FC Andorra vs Cádiz",
+"start": "2026-12-20T17:30:00+00:00",
+"venue": "Estadi de la FAF d'Encamp",
+"tbd": false
+},
+{
+"id": "401883081",
+"league": "esp.2",
+"title": "Sporting Gijón vs Leganés",
+"start": "2026-12-20T17:30:00+00:00",
+"venue": "Estadio El Molinón-Enrique Castro \"Quini\"",
+"tbd": false
+},
+{
+"id": "401885365",
+"league": "por.1",
+"title": "Estrela vs Maritimo",
+"start": "2026-12-20T18:00:00+00:00",
+"venue": "Estádio José Gomes",
+"tbd": false
+},
+{
+"id": "401884693",
+"league": "ger.1",
+"title": "Schalke 04 vs Borussia Mönchengladbach",
+"start": "2026-12-20T18:30:00+00:00",
+"venue": "Veltins Arena",
+"tbd": false
+},
+{
+"id": "401875505",
+"league": "ned.1",
+"title": "PSV Eindhoven vs PEC Zwolle",
+"start": "2026-12-20T19:00:00+00:00",
+"venue": "Philips Stadion",
+"tbd": false
+},
+{
+"id": "401874777",
+"league": "ita.1",
+"title": "Atalanta vs Napoli",
+"start": "2026-12-20T19:45:00+00:00",
+"venue": "New Balance Arena",
+"tbd": false
+},
+{
+"id": "401882763",
+"league": "esp.1",
+"title": "Deportivo vs Real Madrid",
+"start": "2026-12-20T20:00:00+00:00",
+"venue": "Riazor",
+"tbd": false
+},
+{
+"id": "401882286",
+"league": "esp.2",
+"title": "Castellón vs Granada",
+"start": "2026-12-20T20:00:00+00:00",
+"venue": "Nou Estadi Castalia",
+"tbd": false
+},
+{
+"id": "401885359",
+"league": "por.1",
+"title": "Santa Clara vs Vitória de Guimaraes",
+"start": "2026-12-20T20:30:00+00:00",
+"venue": "Estádio de São Miguel",
 "tbd": false
 }
 ]
