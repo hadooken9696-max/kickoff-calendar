@@ -1864,6 +1864,22 @@
 "tbd": false
 },
 {
+"id": "401938766",
+"league": "usa.1",
+"title": "New England Revolution vs Charlotte FC",
+"start": "2026-12-12T23:30:00+00:00",
+"venue": "Gillette Stadium",
+"tbd": false
+},
+{
+"id": "401938810",
+"league": "usa.1",
+"title": "Vancouver Whitecaps vs St. Louis CITY SC",
+"start": "2026-12-13T02:00:00+00:00",
+"venue": "BC Place",
+"tbd": false
+},
+{
 "id": "401875514",
 "league": "ned.1",
 "title": "PSV Eindhoven vs Telstar",
@@ -2382,6 +2398,14 @@
 "start": "2026-12-18T20:00:00+00:00",
 "venue": "The Hawthorns",
 "tbd": false
+},
+{
+"id": "401938809",
+"league": "usa.1",
+"title": "TBD Home vs TBD Away",
+"start": "2026-12-18T20:00:00+00:00",
+"venue": "",
+"tbd": true
 },
 {
 "id": "401885013",
