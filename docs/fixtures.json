@@ -592,6 +592,14 @@
 "tbd": false
 },
 {
+"id": "401938871",
+"league": "mex.1",
+"title": "Cruz Azul vs Guadalajara",
+"start": "2026-12-11T02:00:00+00:00",
+"venue": "Estadio Banorte",
+"tbd": false
+},
+{
 "id": "401885024",
 "league": "ger.2",
 "title": "1. FC Magdeburg vs 1. FC Nürnberg",
@@ -1669,6 +1677,14 @@
 "title": "FC Porto vs Estrela",
 "start": "2026-12-13T20:30:00+00:00",
 "venue": "Estádio do Dragão",
+"tbd": false
+},
+{
+"id": "401938872",
+"league": "mex.1",
+"title": "Guadalajara vs Cruz Azul",
+"start": "2026-12-14T02:07:00+00:00",
+"venue": "Estadio Akron",
 "tbd": false
 },
 {
