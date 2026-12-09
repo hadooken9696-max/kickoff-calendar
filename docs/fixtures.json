@@ -1,61 +1,5 @@
 [
 {
-"id": "401882293",
-"league": "esp.2",
-"title": "Burgos vs Cádiz",
-"start": "2026-12-07T15:15:00+00:00",
-"venue": "Estadio Municipal de El Plantío",
-"tbd": false
-},
-{
-"id": "401883098",
-"league": "esp.2",
-"title": "Córdoba vs Las Palmas",
-"start": "2026-12-07T17:30:00+00:00",
-"venue": "Estadio Municipal Nuevo El Arcángel",
-"tbd": false
-},
-{
-"id": "401875011",
-"league": "ita.1",
-"title": "Venezia vs Sassuolo",
-"start": "2026-12-07T17:30:00+00:00",
-"venue": "Stadio Pier Luigi Penzo",
-"tbd": false
-},
-{
-"id": "401875107",
-"league": "ita.1",
-"title": "Fiorentina vs Cagliari",
-"start": "2026-12-07T19:45:00+00:00",
-"venue": "Stadio Artemio Franchi",
-"tbd": false
-},
-{
-"id": "401882778",
-"league": "esp.1",
-"title": "Sevilla vs Málaga",
-"start": "2026-12-07T20:00:00+00:00",
-"venue": "Ramón Sánchez Pizjuán Stadium",
-"tbd": false
-},
-{
-"id": "401878317",
-"league": "sco.1",
-"title": "Hibernian vs Rangers",
-"start": "2026-12-07T20:00:00+00:00",
-"venue": "Easter Road",
-"tbd": false
-},
-{
-"id": "401885384",
-"league": "por.1",
-"title": "Alverca vs Moreirense",
-"start": "2026-12-07T20:15:00+00:00",
-"venue": "Complexo Desportivo FC Alverca",
-"tbd": false
-},
-{
 "id": "401899507",
 "league": "ita.2",
 "title": "Benevento vs Padova",
@@ -2541,6 +2485,22 @@
 "title": "Sporting CP vs Estoril",
 "start": "2026-12-22T20:45:00+00:00",
 "venue": "Estádio José Alvalade",
+"tbd": false
+},
+{
+"id": "401878501",
+"league": "sco.2",
+"title": "Arbroath vs Inverness Caledonian Thistle",
+"start": "2026-12-23T19:30:00+00:00",
+"venue": "Gayfield Park",
+"tbd": false
+},
+{
+"id": "401878500",
+"league": "sco.2",
+"title": "Ayr United vs Greenock Morton",
+"start": "2026-12-23T19:45:00+00:00",
+"venue": "Somerset Park",
 "tbd": false
 }
 ]
