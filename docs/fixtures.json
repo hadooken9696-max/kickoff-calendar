@@ -1,13 +1,5 @@
 [
 {
-"id": "401881214",
-"league": "eng.4",
-"title": "Crewe Alexandra vs Salford City",
-"start": "2026-12-17T20:00:00+00:00",
-"venue": "Mornflake Stadium",
-"tbd": false
-},
-{
 "id": "401885015",
 "league": "ger.2",
 "title": "1. FC Nürnberg vs VfL Osnabruck",
@@ -2349,6 +2341,326 @@
 "title": "Leeds United vs Everton",
 "start": "2027-01-01T20:00:00+00:00",
 "venue": "Elland Road",
+"tbd": false
+},
+{
+"id": "401875057",
+"league": "ita.1",
+"title": "Cagliari vs Genoa",
+"start": "2027-01-02T11:30:00+00:00",
+"venue": "Unipol Domus",
+"tbd": false
+},
+{
+"id": "401878728",
+"league": "eng.1",
+"title": "Brighton & Hove Albion vs Manchester United",
+"start": "2027-01-02T12:30:00+00:00",
+"venue": "American Express Stadium",
+"tbd": false
+},
+{
+"id": "401878290",
+"league": "sco.1",
+"title": "Dundee vs Dundee United",
+"start": "2027-01-02T12:30:00+00:00",
+"venue": "The Scot Foam Stadium at Dens Park",
+"tbd": false
+},
+{
+"id": "401882750",
+"league": "esp.1",
+"title": "Rayo Vallecano vs Atlético Madrid",
+"start": "2027-01-02T13:00:00+00:00",
+"venue": "Estadio de Vallecas",
+"tbd": false
+},
+{
+"id": "401883077",
+"league": "esp.2",
+"title": "Eibar vs Real Sociedad II",
+"start": "2027-01-02T13:00:00+00:00",
+"venue": "Ipurua",
+"tbd": false
+},
+{
+"id": "401875014",
+"league": "ita.1",
+"title": "Fiorentina vs Lazio",
+"start": "2027-01-02T14:00:00+00:00",
+"venue": "Stadio Artemio Franchi",
+"tbd": false
+},
+{
+"id": "401875042",
+"league": "ita.1",
+"title": "Torino vs Venezia",
+"start": "2027-01-02T14:00:00+00:00",
+"venue": "Stadio Olimpico Grande Torino",
+"tbd": false
+},
+{
+"id": "401879185",
+"league": "eng.1",
+"title": "Arsenal vs Ipswich Town",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Emirates Stadium",
+"tbd": false
+},
+{
+"id": "401879184",
+"league": "eng.1",
+"title": "Brentford vs Crystal Palace",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Gtech Community Stadium",
+"tbd": false
+},
+{
+"id": "401879181",
+"league": "eng.1",
+"title": "Liverpool vs Coventry City",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Anfield",
+"tbd": false
+},
+{
+"id": "401879179",
+"league": "eng.1",
+"title": "Nottingham Forest vs Fulham",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "The City Ground",
+"tbd": false
+},
+{
+"id": "401879178",
+"league": "eng.1",
+"title": "Sunderland vs Hull City",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Stadium of Light",
+"tbd": false
+},
+{
+"id": "401880021",
+"league": "eng.3",
+"title": "Cambridge United vs Mansfield Town",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Cledara Abbey Stadium",
+"tbd": false
+},
+{
+"id": "401880019",
+"league": "eng.3",
+"title": "Plymouth Argyle vs Luton Town",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Home Park",
+"tbd": false
+},
+{
+"id": "401880016",
+"league": "eng.3",
+"title": "Stockport County vs Burton Albion",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Edgeley Park",
+"tbd": false
+},
+{
+"id": "401880673",
+"league": "eng.4",
+"title": "Gillingham vs Exeter City",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Priestfield Stadium",
+"tbd": false
+},
+{
+"id": "401880670",
+"league": "eng.4",
+"title": "Northampton Town vs Bristol Rovers",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Sixfields Stadium",
+"tbd": false
+},
+{
+"id": "401878289",
+"league": "sco.1",
+"title": "Falkirk vs Hibernian",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Falkirk Stadium",
+"tbd": false
+},
+{
+"id": "401878288",
+"league": "sco.1",
+"title": "Heart of Midlothian vs Kilmarnock",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Tynecastle Park",
+"tbd": false
+},
+{
+"id": "401878287",
+"league": "sco.1",
+"title": "Motherwell vs St Johnstone",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Fir Park",
+"tbd": false
+},
+{
+"id": "401878496",
+"league": "sco.2",
+"title": "Greenock Morton vs Livingston",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Cappielow Park",
+"tbd": false
+},
+{
+"id": "401878495",
+"league": "sco.2",
+"title": "Inverness Caledonian Thistle vs Dunfermline Athletic",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Caledonian Stadium",
+"tbd": false
+},
+{
+"id": "401878494",
+"league": "sco.2",
+"title": "Queen's Park vs Ayr United",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "The City Stadium",
+"tbd": false
+},
+{
+"id": "401878493",
+"league": "sco.2",
+"title": "Raith Rovers vs Arbroath",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Stark's Park",
+"tbd": false
+},
+{
+"id": "401878492",
+"league": "sco.2",
+"title": "Stenhousemuir vs Partick Thistle",
+"start": "2027-01-02T15:00:00+00:00",
+"venue": "Ochilview Park",
+"tbd": false
+},
+{
+"id": "401882753",
+"league": "esp.1",
+"title": "Levante vs Valencia",
+"start": "2027-01-02T15:15:00+00:00",
+"venue": "Estadi Ciutat de València",
+"tbd": false
+},
+{
+"id": "401883075",
+"league": "esp.2",
+"title": "Girona vs CD Sabadell",
+"start": "2027-01-02T15:15:00+00:00",
+"venue": "Estadi Montilivi",
+"tbd": false
+},
+{
+"id": "401876367",
+"league": "fra.1",
+"title": "Brest vs Marseille",
+"start": "2027-01-02T16:00:00+00:00",
+"venue": "Stade Francis-Le Blé",
+"tbd": false
+},
+{
+"id": "401875076",
+"league": "ita.1",
+"title": "AS Roma vs Frosinone",
+"start": "2027-01-02T17:00:00+00:00",
+"venue": "Olimpico",
+"tbd": false
+},
+{
+"id": "401878729",
+"league": "eng.1",
+"title": "AFC Bournemouth vs Aston Villa",
+"start": "2027-01-02T17:30:00+00:00",
+"venue": "Vitality Stadium",
+"tbd": false
+},
+{
+"id": "401882748",
+"league": "esp.1",
+"title": "Real Sociedad vs Osasuna",
+"start": "2027-01-02T17:30:00+00:00",
+"venue": "Reale Arena",
+"tbd": false
+},
+{
+"id": "401882284",
+"league": "esp.2",
+"title": "Real Valladolid vs Burgos",
+"start": "2027-01-02T17:30:00+00:00",
+"venue": "Estadio José Zorrilla",
+"tbd": false
+},
+{
+"id": "401874986",
+"league": "ita.1",
+"title": "Monza vs AC Milan",
+"start": "2027-01-02T19:45:00+00:00",
+"venue": "U-Power Stadium",
+"tbd": false
+},
+{
+"id": "401882754",
+"league": "esp.1",
+"title": "Espanyol vs Barcelona",
+"start": "2027-01-02T20:00:00+00:00",
+"venue": "RCDE Stadium",
+"tbd": false
+},
+{
+"id": "401883074",
+"league": "esp.2",
+"title": "Granada vs Almería",
+"start": "2027-01-02T20:00:00+00:00",
+"venue": "Nuevo Estadio de Los Cármenes",
+"tbd": false
+},
+{
+"id": "401876363",
+"league": "fra.1",
+"title": "AS Monaco vs Nice",
+"start": "2027-01-02T20:00:00+00:00",
+"venue": "Stade Louis II",
+"tbd": false
+},
+{
+"id": "401876364",
+"league": "fra.1",
+"title": "Lorient vs AJ Auxerre",
+"start": "2027-01-02T20:00:00+00:00",
+"venue": "Stade du Moustoir - Yves Allainmat",
+"tbd": false
+},
+{
+"id": "401876361",
+"league": "fra.1",
+"title": "Toulouse vs Angers",
+"start": "2027-01-02T20:00:00+00:00",
+"venue": "Stadium Municipal de Toulouse",
+"tbd": false
+},
+{
+"id": "401876360",
+"league": "fra.1",
+"title": "Troyes vs Stade Rennais",
+"start": "2027-01-02T20:00:00+00:00",
+"venue": "Stade de l'Aube",
+"tbd": false
+},
+{
+"id": "401885340",
+"league": "por.1",
+"title": "Sporting CP vs Santa Clara",
+"start": "2027-01-02T20:30:00+00:00",
+"venue": "Estádio José Alvalade",
 "tbd": false
 }
 ]
