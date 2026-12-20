@@ -1,93 +1,5 @@
 [
 {
-"id": "401885015",
-"league": "ger.2",
-"title": "1. FC Nürnberg vs VfL Osnabruck",
-"start": "2026-12-18T17:30:00+00:00",
-"venue": "Max-Morlock-Stadion",
-"tbd": false
-},
-{
-"id": "401885012",
-"league": "ger.2",
-"title": "Energie Cottbus vs Holstein Kiel",
-"start": "2026-12-18T17:30:00+00:00",
-"venue": "Stadion Der Freundschaft",
-"tbd": false
-},
-{
-"id": "401875016",
-"league": "ita.1",
-"title": "Frosinone vs Lazio",
-"start": "2026-12-18T17:30:00+00:00",
-"venue": "Stadio Benito Stirpe",
-"tbd": false
-},
-{
-"id": "401875503",
-"league": "ned.1",
-"title": "Telstar vs Willem II",
-"start": "2026-12-18T19:00:00+00:00",
-"venue": "711 Stadion",
-"tbd": false
-},
-{
-"id": "401884700",
-"league": "ger.1",
-"title": "Bayern Munich vs Werder Bremen",
-"start": "2026-12-18T19:30:00+00:00",
-"venue": "Allianz Arena",
-"tbd": false
-},
-{
-"id": "401899484",
-"league": "ita.2",
-"title": "Hellas Verona vs Cremonese",
-"start": "2026-12-18T19:30:00+00:00",
-"venue": "Stadio Marcantonio Bentegodi",
-"tbd": false
-},
-{
-"id": "401878503",
-"league": "sco.2",
-"title": "Queen's Park vs Raith Rovers",
-"start": "2026-12-18T19:30:00+00:00",
-"venue": "The City Stadium",
-"tbd": false
-},
-{
-"id": "401880057",
-"league": "eng.3",
-"title": "Cambridge United vs Stevenage",
-"start": "2026-12-18T19:45:00+00:00",
-"venue": "Cledara Abbey Stadium",
-"tbd": false
-},
-{
-"id": "401874996",
-"league": "ita.1",
-"title": "Lecce vs Internazionale",
-"start": "2026-12-18T19:45:00+00:00",
-"venue": "Via Del Mare",
-"tbd": false
-},
-{
-"id": "401880078",
-"league": "eng.2",
-"title": "West Bromwich Albion vs Sheffield United",
-"start": "2026-12-18T20:00:00+00:00",
-"venue": "The Hawthorns",
-"tbd": false
-},
-{
-"id": "401938809",
-"league": "usa.1",
-"title": "Vancouver Whitecaps vs New England Revolution",
-"start": "2026-12-19T02:00:00+00:00",
-"venue": "BC Place",
-"tbd": false
-},
-{
 "id": "401885013",
 "league": "ger.2",
 "title": "Karlsruher SC vs Dynamo Dresden",
@@ -2661,6 +2573,206 @@
 "title": "Sporting CP vs Santa Clara",
 "start": "2027-01-02T20:30:00+00:00",
 "venue": "Estádio José Alvalade",
+"tbd": false
+},
+{
+"id": "401874793",
+"league": "ita.1",
+"title": "Internazionale vs Sassuolo",
+"start": "2027-01-03T11:30:00+00:00",
+"venue": "San Siro",
+"tbd": false
+},
+{
+"id": "401878286",
+"league": "sco.1",
+"title": "Rangers vs Celtic",
+"start": "2027-01-03T12:00:00+00:00",
+"venue": "Ibrox Stadium",
+"tbd": false
+},
+{
+"id": "401882747",
+"league": "esp.1",
+"title": "Villarreal vs Sevilla",
+"start": "2027-01-03T13:00:00+00:00",
+"venue": "Estadio de la Cerámica",
+"tbd": false
+},
+{
+"id": "401883078",
+"league": "esp.2",
+"title": "Córdoba vs FC Andorra",
+"start": "2027-01-03T13:00:00+00:00",
+"venue": "Estadio Municipal Nuevo El Arcángel",
+"tbd": false
+},
+{
+"id": "401879183",
+"league": "eng.1",
+"title": "Chelsea vs Newcastle United",
+"start": "2027-01-03T14:00:00+00:00",
+"venue": "Stamford Bridge",
+"tbd": false
+},
+{
+"id": "401876366",
+"league": "fra.1",
+"title": "Le Mans vs Lyon",
+"start": "2027-01-03T14:00:00+00:00",
+"venue": "Stade Marie-Marvingt",
+"tbd": false
+},
+{
+"id": "401874830",
+"league": "ita.1",
+"title": "Como vs Lecce",
+"start": "2027-01-03T14:00:00+00:00",
+"venue": "Giuseppe Sinigaglia",
+"tbd": false
+},
+{
+"id": "401874770",
+"league": "ita.1",
+"title": "Udinese vs Atalanta",
+"start": "2027-01-03T14:00:00+00:00",
+"venue": "Stadio Friuli",
+"tbd": false
+},
+{
+"id": "401878285",
+"league": "sco.1",
+"title": "St Mirren vs Aberdeen",
+"start": "2027-01-03T14:30:00+00:00",
+"venue": "The SMISA Stadium",
+"tbd": false
+},
+{
+"id": "401882749",
+"league": "esp.1",
+"title": "Real Madrid vs Getafe",
+"start": "2027-01-03T15:15:00+00:00",
+"venue": "Santiago Bernabéu",
+"tbd": false
+},
+{
+"id": "401883079",
+"league": "esp.2",
+"title": "Cádiz vs Albacete",
+"start": "2027-01-03T15:15:00+00:00",
+"venue": "Nuevo Mirandilla",
+"tbd": false
+},
+{
+"id": "401885353",
+"league": "por.1",
+"title": "Moreirense vs Académico de Viseu",
+"start": "2027-01-03T15:30:00+00:00",
+"venue": "Estádio Comendador Joaquim de Almeida Freitas",
+"tbd": false
+},
+{
+"id": "401876365",
+"league": "fra.1",
+"title": "Lille vs Strasbourg",
+"start": "2027-01-03T16:15:00+00:00",
+"venue": "Decathlon Arena - Stade Pierre-Mauroy",
+"tbd": false
+},
+{
+"id": "401876362",
+"league": "fra.1",
+"title": "Paris FC vs Le Havre AC",
+"start": "2027-01-03T16:15:00+00:00",
+"venue": "Stade Jean Bouin",
+"tbd": false
+},
+{
+"id": "401879180",
+"league": "eng.1",
+"title": "Manchester City vs Tottenham Hotspur",
+"start": "2027-01-03T16:30:00+00:00",
+"venue": "Etihad Stadium",
+"tbd": false
+},
+{
+"id": "401875020",
+"league": "ita.1",
+"title": "Parma vs Napoli",
+"start": "2027-01-03T17:00:00+00:00",
+"venue": "Ennio Tardini",
+"tbd": false
+},
+{
+"id": "401882752",
+"league": "esp.1",
+"title": "Málaga vs Elche",
+"start": "2027-01-03T17:30:00+00:00",
+"venue": "La Rosaleda",
+"tbd": false
+},
+{
+"id": "401882751",
+"league": "esp.1",
+"title": "Racing Santander vs Athletic Club",
+"start": "2027-01-03T17:30:00+00:00",
+"venue": "El Sardineros",
+"tbd": false
+},
+{
+"id": "401883073",
+"league": "esp.2",
+"title": "Las Palmas vs Tenerife",
+"start": "2027-01-03T17:30:00+00:00",
+"venue": "Estadio Gran Canaria",
+"tbd": false
+},
+{
+"id": "401883071",
+"league": "esp.2",
+"title": "Real Oviedo vs Castellón",
+"start": "2027-01-03T17:30:00+00:00",
+"venue": "Estadio Carlos Tartiere",
+"tbd": false
+},
+{
+"id": "401876359",
+"league": "fra.1",
+"title": "Lens vs Paris Saint-Germain",
+"start": "2027-01-03T19:45:00+00:00",
+"venue": "Stade Bollaert-Delelis",
+"tbd": false
+},
+{
+"id": "401875000",
+"league": "ita.1",
+"title": "Bologna vs Juventus",
+"start": "2027-01-03T19:45:00+00:00",
+"venue": "Renato Dall'Ara",
+"tbd": false
+},
+{
+"id": "401882755",
+"league": "esp.1",
+"title": "Celta Vigo vs Deportivo",
+"start": "2027-01-03T20:00:00+00:00",
+"venue": "Balaidos",
+"tbd": false
+},
+{
+"id": "401883072",
+"league": "esp.2",
+"title": "Mallorca vs Sporting Gijón",
+"start": "2027-01-03T20:00:00+00:00",
+"venue": "Estadi Mallorca Son Moix",
+"tbd": false
+},
+{
+"id": "401885349",
+"league": "por.1",
+"title": "Vitória de Guimaraes vs Rio Ave",
+"start": "2027-01-03T20:30:00+00:00",
+"venue": "Estádio D. Afonso Henriques",
 "tbd": false
 }
 ]
