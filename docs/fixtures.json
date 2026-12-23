@@ -1,45 +1,5 @@
 [
 {
-"id": "401885360",
-"league": "por.1",
-"title": "Rio Ave vs Benfica",
-"start": "2026-12-21T18:45:00+00:00",
-"venue": "Estádio do Rio Ave",
-"tbd": false
-},
-{
-"id": "401883300",
-"league": "esp.2",
-"title": "RC Celta Fortuna vs Eldense",
-"start": "2026-12-21T19:30:00+00:00",
-"venue": "Balaidos",
-"tbd": false
-},
-{
-"id": "401879202",
-"league": "eng.1",
-"title": "Chelsea vs Aston Villa",
-"start": "2026-12-21T20:00:00+00:00",
-"venue": "Stamford Bridge",
-"tbd": false
-},
-{
-"id": "401882765",
-"league": "esp.1",
-"title": "Athletic Club vs Real Betis",
-"start": "2026-12-21T20:00:00+00:00",
-"venue": "San Mamés",
-"tbd": false
-},
-{
-"id": "401885362",
-"league": "por.1",
-"title": "FC Famalicao vs FC Porto",
-"start": "2026-12-21T20:45:00+00:00",
-"venue": "Estádio Municipal 22 de Junho",
-"tbd": false
-},
-{
 "id": "401885363",
 "league": "por.1",
 "title": "Braga vs Académico de Viseu",
@@ -1949,6 +1909,78 @@
 "title": "Sunderland vs Liverpool",
 "start": "2027-01-05T20:15:00+00:00",
 "venue": "Stadium of Light",
+"tbd": false
+},
+{
+"id": "401875070",
+"league": "ita.1",
+"title": "Juventus vs Torino",
+"start": "2027-01-06T11:30:00+00:00",
+"venue": "Allianz Stadium",
+"tbd": false
+},
+{
+"id": "401875087",
+"league": "ita.1",
+"title": "Frosinone vs Bologna",
+"start": "2027-01-06T14:00:00+00:00",
+"venue": "Stadio Benito Stirpe",
+"tbd": false
+},
+{
+"id": "401875033",
+"league": "ita.1",
+"title": "Lecce vs Parma",
+"start": "2027-01-06T14:00:00+00:00",
+"venue": "Via Del Mare",
+"tbd": false
+},
+{
+"id": "401874843",
+"league": "ita.1",
+"title": "Atalanta vs Como",
+"start": "2027-01-06T17:00:00+00:00",
+"venue": "New Balance Arena",
+"tbd": false
+},
+{
+"id": "401879175",
+"league": "eng.1",
+"title": "Crystal Palace vs Chelsea",
+"start": "2027-01-06T19:30:00+00:00",
+"venue": "Selhurst Park",
+"tbd": false
+},
+{
+"id": "401879173",
+"league": "eng.1",
+"title": "Fulham vs Tottenham Hotspur",
+"start": "2027-01-06T19:30:00+00:00",
+"venue": "Craven Cottage",
+"tbd": false
+},
+{
+"id": "401879172",
+"league": "eng.1",
+"title": "Ipswich Town vs Coventry City",
+"start": "2027-01-06T19:30:00+00:00",
+"venue": "Portman Road",
+"tbd": false
+},
+{
+"id": "401874778",
+"league": "ita.1",
+"title": "Lazio vs Internazionale",
+"start": "2027-01-06T19:45:00+00:00",
+"venue": "Olimpico",
+"tbd": false
+},
+{
+"id": "401879171",
+"league": "eng.1",
+"title": "Leeds United vs Manchester City",
+"start": "2027-01-06T20:15:00+00:00",
+"venue": "Elland Road",
 "tbd": false
 }
 ]
