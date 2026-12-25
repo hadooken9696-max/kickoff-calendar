@@ -1,21 +1,5 @@
 [
 {
-"id": "401878501",
-"league": "sco.2",
-"title": "Arbroath vs Inverness Caledonian Thistle",
-"start": "2026-12-23T19:30:00+00:00",
-"venue": "Gayfield Park",
-"tbd": false
-},
-{
-"id": "401878500",
-"league": "sco.2",
-"title": "Ayr United vs Greenock Morton",
-"start": "2026-12-23T19:45:00+00:00",
-"venue": "Somerset Park",
-"tbd": false
-},
-{
 "id": "401878737",
 "league": "eng.1",
 "title": "Aston Villa vs Leeds United",
@@ -1981,6 +1965,54 @@
 "title": "Manchester United vs Newcastle United",
 "start": "2027-01-07T20:00:00+00:00",
 "venue": "Old Trafford",
+"tbd": false
+},
+{
+"id": "401875502",
+"league": "ned.1",
+"title": "FC Twente vs Fortuna Sittard",
+"start": "2027-01-08T19:00:00+00:00",
+"venue": "De Grolsch Veste",
+"tbd": false
+},
+{
+"id": "401884691",
+"league": "ger.1",
+"title": "Borussia Dortmund vs Mainz",
+"start": "2027-01-08T19:30:00+00:00",
+"venue": "Signal Iduna Park",
+"tbd": false
+},
+{
+"id": "401882742",
+"league": "esp.1",
+"title": "Elche vs Getafe",
+"start": "2027-01-08T20:00:00+00:00",
+"venue": "Estadio Martínez Valero",
+"tbd": false
+},
+{
+"id": "401944096",
+"league": "mex.1",
+"title": "Atlante vs Querétaro",
+"start": "2027-01-09T01:00:00+00:00",
+"venue": "Estadio Banorte",
+"tbd": false
+},
+{
+"id": "401943976",
+"league": "mex.1",
+"title": "Atlas vs León",
+"start": "2027-01-09T03:00:00+00:00",
+"venue": "Estadio Jalisco",
+"tbd": false
+},
+{
+"id": "401944065",
+"league": "mex.1",
+"title": "FC Juárez vs Cruz Azul",
+"start": "2027-01-09T03:00:00+00:00",
+"venue": "Estadio Olímpico Benito Juárez",
 "tbd": false
 }
 ]
