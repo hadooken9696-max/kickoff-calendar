@@ -2014,5 +2014,381 @@
 "start": "2027-01-09T03:00:00+00:00",
 "venue": "Estadio Olímpico Benito Juárez",
 "tbd": false
+},
+{
+"id": "401880004",
+"league": "eng.3",
+"title": "Oxford United vs AFC Wimbledon",
+"start": "2027-01-09T12:30:00+00:00",
+"venue": "The Kassam Stadium",
+"tbd": false
+},
+{
+"id": "401880002",
+"league": "eng.3",
+"title": "Stevenage vs Cambridge United",
+"start": "2027-01-09T12:30:00+00:00",
+"venue": "Lamex Stadium",
+"tbd": false
+},
+{
+"id": "401882744",
+"league": "esp.1",
+"title": "Atlético Madrid vs Racing Santander",
+"start": "2027-01-09T13:00:00+00:00",
+"venue": "Riyadh Air Metropolitano",
+"tbd": false
+},
+{
+"id": "401874794",
+"league": "ita.1",
+"title": "Monza vs Frosinone",
+"start": "2027-01-09T14:00:00+00:00",
+"venue": "U-Power Stadium",
+"tbd": false
+},
+{
+"id": "401899467",
+"league": "ita.2",
+"title": "Cesena vs Modena",
+"start": "2027-01-09T14:00:00+00:00",
+"venue": "Estadio Dino Manuzzi",
+"tbd": false
+},
+{
+"id": "401899466",
+"league": "ita.2",
+"title": "Juve Stabia vs Sampdoria",
+"start": "2027-01-09T14:00:00+00:00",
+"venue": "Romeo Menti di Castellammare",
+"tbd": false
+},
+{
+"id": "401899464",
+"league": "ita.2",
+"title": "Mantova vs Carrarese",
+"start": "2027-01-09T14:00:00+00:00",
+"venue": "Stadio Danilo Martelli",
+"tbd": false
+},
+{
+"id": "401899463",
+"league": "ita.2",
+"title": "Padova vs Cremonese",
+"start": "2027-01-09T14:00:00+00:00",
+"venue": "Euganeo",
+"tbd": false
+},
+{
+"id": "401899460",
+"league": "ita.2",
+"title": "Sudtirol vs Benevento",
+"start": "2027-01-09T14:00:00+00:00",
+"venue": "Stadio Druso",
+"tbd": false
+},
+{
+"id": "401899465",
+"league": "ita.2",
+"title": "Vicenza vs Virtus Entella",
+"start": "2027-01-09T14:00:00+00:00",
+"venue": "Romeo Menti di Vicenza",
+"tbd": false
+},
+{
+"id": "401884688",
+"league": "ger.1",
+"title": "Eintracht Frankfurt vs Schalke 04",
+"start": "2027-01-09T14:30:00+00:00",
+"venue": "Deutsche Bank Park",
+"tbd": false
+},
+{
+"id": "401884685",
+"league": "ger.1",
+"title": "FC Cologne vs SC Freiburg",
+"start": "2027-01-09T14:30:00+00:00",
+"venue": "RheinEnergieStadion",
+"tbd": false
+},
+{
+"id": "401884683",
+"league": "ger.1",
+"title": "SC Paderborn 07 vs RB Leipzig",
+"start": "2027-01-09T14:30:00+00:00",
+"venue": "Home Deluxe Arena",
+"tbd": false
+},
+{
+"id": "401884689",
+"league": "ger.1",
+"title": "TSG Hoffenheim vs SV Elversberg",
+"start": "2027-01-09T14:30:00+00:00",
+"venue": "PreZero Arena",
+"tbd": false
+},
+{
+"id": "401884690",
+"league": "ger.1",
+"title": "VfB Stuttgart vs FC Augsburg",
+"start": "2027-01-09T14:30:00+00:00",
+"venue": "MHPArena",
+"tbd": false
+},
+{
+"id": "401880011",
+"league": "eng.3",
+"title": "Doncaster Rovers vs Wycombe Wanderers",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "Eco-Power Stadium",
+"tbd": false
+},
+{
+"id": "401880010",
+"league": "eng.3",
+"title": "Huddersfield Town vs Barnsley",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "John Smith's Stadium",
+"tbd": false
+},
+{
+"id": "401880663",
+"league": "eng.4",
+"title": "Bristol Rovers vs Rochdale",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "Memorial Stadium",
+"tbd": false
+},
+{
+"id": "401880662",
+"league": "eng.4",
+"title": "Cheltenham Town vs Gillingham",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "The Completely-Suzuki Stadium",
+"tbd": false
+},
+{
+"id": "401880658",
+"league": "eng.4",
+"title": "Fleetwood Town vs Colchester United",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "Highbury Stadium",
+"tbd": false
+},
+{
+"id": "401880653",
+"league": "eng.4",
+"title": "Tranmere Rovers vs Swindon Town",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "Prenton Park",
+"tbd": false
+},
+{
+"id": "401878284",
+"league": "sco.1",
+"title": "Aberdeen vs Heart of Midlothian",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "Pittodrie Stadium",
+"tbd": false
+},
+{
+"id": "401878283",
+"league": "sco.1",
+"title": "Celtic vs Dundee",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "Celtic Park",
+"tbd": false
+},
+{
+"id": "401878281",
+"league": "sco.1",
+"title": "Hibernian vs Motherwell",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "Easter Road",
+"tbd": false
+},
+{
+"id": "401878280",
+"league": "sco.1",
+"title": "Kilmarnock vs St Mirren",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "The BBSP Stadium",
+"tbd": false
+},
+{
+"id": "401878279",
+"league": "sco.1",
+"title": "St Johnstone vs Falkirk",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "McDiarmid Park",
+"tbd": false
+},
+{
+"id": "401878491",
+"league": "sco.2",
+"title": "Ayr United vs Arbroath",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "Somerset Park",
+"tbd": false
+},
+{
+"id": "401878490",
+"league": "sco.2",
+"title": "Dunfermline Athletic vs Queen's Park",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "KDM Group East End Park",
+"tbd": false
+},
+{
+"id": "401878489",
+"league": "sco.2",
+"title": "Inverness Caledonian Thistle vs Raith Rovers",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "Caledonian Stadium",
+"tbd": false
+},
+{
+"id": "401878488",
+"league": "sco.2",
+"title": "Partick Thistle vs Livingston",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "Firhill Stadium",
+"tbd": false
+},
+{
+"id": "401878487",
+"league": "sco.2",
+"title": "Stenhousemuir vs Greenock Morton",
+"start": "2027-01-09T15:00:00+00:00",
+"venue": "Ochilview Park",
+"tbd": false
+},
+{
+"id": "401882743",
+"league": "esp.1",
+"title": "Deportivo vs Rayo Vallecano",
+"start": "2027-01-09T15:15:00+00:00",
+"venue": "Riazor",
+"tbd": false
+},
+{
+"id": "401875501",
+"league": "ned.1",
+"title": "Sparta Rotterdam vs Excelsior",
+"start": "2027-01-09T15:30:00+00:00",
+"venue": "Sparta-Stadion Het Kasteel",
+"tbd": false
+},
+{
+"id": "401899462",
+"league": "ita.2",
+"title": "Palermo vs Empoli",
+"start": "2027-01-09T16:15:00+00:00",
+"venue": "Stadio Renzo Barbera",
+"tbd": false
+},
+{
+"id": "401875089",
+"league": "ita.1",
+"title": "AS Roma vs AC Milan",
+"start": "2027-01-09T17:00:00+00:00",
+"venue": "Olimpico",
+"tbd": false
+},
+{
+"id": "401884687",
+"league": "ger.1",
+"title": "Borussia Mönchengladbach vs Bayern Munich",
+"start": "2027-01-09T17:30:00+00:00",
+"venue": "BORUSSIA-PARK",
+"tbd": false
+},
+{
+"id": "401878282",
+"league": "sco.1",
+"title": "Dundee United vs Rangers",
+"start": "2027-01-09T17:30:00+00:00",
+"venue": "Tannadice Park",
+"tbd": false
+},
+{
+"id": "401875500",
+"league": "ned.1",
+"title": "PEC Zwolle vs FC Utrecht",
+"start": "2027-01-09T17:45:00+00:00",
+"venue": "MAC³PARK Stadion",
+"tbd": false
+},
+{
+"id": "401899469",
+"league": "ita.2",
+"title": "Arezzo vs Hellas Verona",
+"start": "2027-01-09T18:30:00+00:00",
+"venue": "Stadio Città di Arezzo",
+"tbd": false
+},
+{
+"id": "401875499",
+"league": "ned.1",
+"title": "Willem II vs Ajax Amsterdam",
+"start": "2027-01-09T19:00:00+00:00",
+"venue": "Koning Willem II Stadion",
+"tbd": false
+},
+{
+"id": "401874997",
+"league": "ita.1",
+"title": "Bologna vs Genoa",
+"start": "2027-01-09T19:45:00+00:00",
+"venue": "Renato Dall'Ara",
+"tbd": false
+},
+{
+"id": "401882739",
+"league": "esp.1",
+"title": "Real Madrid vs Levante",
+"start": "2027-01-09T20:00:00+00:00",
+"venue": "Santiago Bernabéu",
+"tbd": false
+},
+{
+"id": "401875498",
+"league": "ned.1",
+"title": "AZ Alkmaar vs Heerenveen",
+"start": "2027-01-09T20:00:00+00:00",
+"venue": "AFAS Stadion",
+"tbd": false
+},
+{
+"id": "401944068",
+"league": "mex.1",
+"title": "Atlético de San Luis vs Pumas UNAM",
+"start": "2027-01-09T23:00:00+00:00",
+"venue": "Estadio Libertad Financiera",
+"tbd": false
+},
+{
+"id": "401944061",
+"league": "mex.1",
+"title": "América vs Necaxa",
+"start": "2027-01-10T01:00:00+00:00",
+"venue": "Estadio Banorte",
+"tbd": false
+},
+{
+"id": "401944071",
+"league": "mex.1",
+"title": "Tigres UANL vs Santos",
+"start": "2027-01-10T01:00:00+00:00",
+"venue": "Estadio Universitario",
+"tbd": false
+},
+{
+"id": "401944125",
+"league": "mex.1",
+"title": "Tijuana vs Guadalajara",
+"start": "2027-01-10T03:00:00+00:00",
+"venue": "Estadio Caliente",
+"tbd": false
 }
 ]
