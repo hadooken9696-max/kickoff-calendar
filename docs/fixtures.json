@@ -280,14 +280,6 @@
 "tbd": false
 },
 {
-"id": "401880694",
-"league": "eng.4",
-"title": "Fleetwood Town vs Crewe Alexandra",
-"start": "2026-12-26T15:00:00+00:00",
-"venue": "Highbury Stadium",
-"tbd": false
-},
-{
 "id": "401880693",
 "league": "eng.4",
 "title": "Oldham Athletic vs York City",
@@ -381,6 +373,14 @@
 "title": "Partick Thistle vs Queen's Park",
 "start": "2026-12-26T15:00:00+00:00",
 "venue": "Firhill Stadium",
+"tbd": false
+},
+{
+"id": "401880694",
+"league": "eng.4",
+"title": "Fleetwood Town vs Crewe Alexandra",
+"start": "2026-12-26T15:30:00+00:00",
+"venue": "Highbury Stadium",
 "tbd": false
 },
 {
