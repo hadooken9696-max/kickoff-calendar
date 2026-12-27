@@ -2390,5 +2390,301 @@
 "start": "2027-01-10T03:00:00+00:00",
 "venue": "Estadio Caliente",
 "tbd": false
+},
+{
+"id": "401875497",
+"league": "ned.1",
+"title": "NEC Nijmegen vs SC Cambuur",
+"start": "2027-01-10T11:15:00+00:00",
+"venue": "Goffertstadion",
+"tbd": false
+},
+{
+"id": "401874805",
+"league": "ita.1",
+"title": "Como vs Lazio",
+"start": "2027-01-10T11:30:00+00:00",
+"venue": "Giuseppe Sinigaglia",
+"tbd": false
+},
+{
+"id": "401882746",
+"league": "esp.1",
+"title": "Alavés vs Real Sociedad",
+"start": "2027-01-10T13:00:00+00:00",
+"venue": "Mendizorrotza",
+"tbd": false
+},
+{
+"id": "401875496",
+"league": "ned.1",
+"title": "ADO Den Haag vs Telstar",
+"start": "2027-01-10T13:30:00+00:00",
+"venue": "ADO Den Haag Stadium",
+"tbd": false
+},
+{
+"id": "401875495",
+"league": "ned.1",
+"title": "Feyenoord Rotterdam vs PSV Eindhoven",
+"start": "2027-01-10T13:30:00+00:00",
+"venue": "De Kuip",
+"tbd": false
+},
+{
+"id": "401875046",
+"league": "ita.1",
+"title": "Fiorentina vs Lecce",
+"start": "2027-01-10T14:00:00+00:00",
+"venue": "Stadio Artemio Franchi",
+"tbd": false
+},
+{
+"id": "401875079",
+"league": "ita.1",
+"title": "Parma vs Venezia",
+"start": "2027-01-10T14:00:00+00:00",
+"venue": "Ennio Tardini",
+"tbd": false
+},
+{
+"id": "401899468",
+"league": "ita.2",
+"title": "Ascoli vs Catanzaro",
+"start": "2027-01-10T14:00:00+00:00",
+"venue": "Stadio Cino e Lillo Del Duca",
+"tbd": false
+},
+{
+"id": "401884684",
+"league": "ger.1",
+"title": "Werder Bremen vs 1. FC Union Berlin",
+"start": "2027-01-10T14:30:00+00:00",
+"venue": "Weserstadion",
+"tbd": false
+},
+{
+"id": "401882741",
+"league": "esp.1",
+"title": "Espanyol vs Real Betis",
+"start": "2027-01-10T15:15:00+00:00",
+"venue": "RCDE Stadium",
+"tbd": false
+},
+{
+"id": "401882737",
+"league": "esp.1",
+"title": "Valencia vs Málaga",
+"start": "2027-01-10T15:15:00+00:00",
+"venue": "Mestalla Stadium",
+"tbd": false
+},
+{
+"id": "401885347",
+"league": "por.1",
+"title": "Alverca vs Maritimo",
+"start": "2027-01-10T15:30:00+00:00",
+"venue": "Complexo Desportivo FC Alverca",
+"tbd": false
+},
+{
+"id": "401885342",
+"league": "por.1",
+"title": "C.D. Nacional vs Gil Vicente",
+"start": "2027-01-10T15:30:00+00:00",
+"venue": "Estádio da Madeira",
+"tbd": false
+},
+{
+"id": "401875494",
+"league": "ned.1",
+"title": "FC Groningen vs Go Ahead Eagles",
+"start": "2027-01-10T15:45:00+00:00",
+"venue": "Euroborg",
+"tbd": false
+},
+{
+"id": "401899461",
+"league": "ita.2",
+"title": "Pisa vs US Avellino",
+"start": "2027-01-10T16:15:00+00:00",
+"venue": "Arena Garibaldi - Stadio Romeo Anconetani",
+"tbd": false
+},
+{
+"id": "401884686",
+"league": "ger.1",
+"title": "Hamburg SV vs Bayer Leverkusen",
+"start": "2027-01-10T16:30:00+00:00",
+"venue": "Volksparkstadion",
+"tbd": false
+},
+{
+"id": "401875015",
+"league": "ita.1",
+"title": "Torino vs Atalanta",
+"start": "2027-01-10T17:00:00+00:00",
+"venue": "Stadio Olimpico Grande Torino",
+"tbd": false
+},
+{
+"id": "401882745",
+"league": "esp.1",
+"title": "Athletic Club vs Villarreal",
+"start": "2027-01-10T17:30:00+00:00",
+"venue": "San Mamés",
+"tbd": false
+},
+{
+"id": "401875035",
+"league": "ita.1",
+"title": "Internazionale vs Juventus",
+"start": "2027-01-10T19:45:00+00:00",
+"venue": "San Siro",
+"tbd": false
+},
+{
+"id": "401882740",
+"league": "esp.1",
+"title": "Osasuna vs Barcelona",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "El Sadar",
+"tbd": false
+},
+{
+"id": "401883070",
+"league": "esp.2",
+"title": "Albacete vs FC Andorra",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "Carlos Belmonte",
+"tbd": true
+},
+{
+"id": "401883069",
+"league": "esp.2",
+"title": "Almería vs Las Palmas",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "Power Horse Stadium",
+"tbd": true
+},
+{
+"id": "401883068",
+"league": "esp.2",
+"title": "Castellón vs Cádiz",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "Nou Estadi Castalia",
+"tbd": true
+},
+{
+"id": "401882282",
+"league": "esp.2",
+"title": "CD Sabadell vs Real Valladolid",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "Estadi Municipal de la Nova Creu Alta",
+"tbd": true
+},
+{
+"id": "401883067",
+"league": "esp.2",
+"title": "Ceuta vs Girona",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "Estadio Alfonso Murube",
+"tbd": true
+},
+{
+"id": "401883066",
+"league": "esp.2",
+"title": "Leganés vs Eibar",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "Estadio Municipal de Butarque",
+"tbd": true
+},
+{
+"id": "401882283",
+"league": "esp.2",
+"title": "Mallorca vs Real Oviedo",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "Estadi Mallorca Son Moix",
+"tbd": true
+},
+{
+"id": "401883298",
+"league": "esp.2",
+"title": "RC Celta Fortuna vs Granada",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "Balaidos",
+"tbd": true
+},
+{
+"id": "401883065",
+"league": "esp.2",
+"title": "Real Sociedad II vs Eldense",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "Instalaciones de Zubieta",
+"tbd": true
+},
+{
+"id": "401882281",
+"league": "esp.2",
+"title": "Sporting Gijón vs Córdoba",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "Estadio El Molinón-Enrique Castro \"Quini\"",
+"tbd": true
+},
+{
+"id": "401882280",
+"league": "esp.2",
+"title": "Tenerife vs Burgos",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "Estadio Heliodoro Rodríguez López",
+"tbd": true
+},
+{
+"id": "401885348",
+"league": "por.1",
+"title": "Académico de Viseu vs Casa Pia",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "Estádio do Fontelo",
+"tbd": true
+},
+{
+"id": "401885345",
+"league": "por.1",
+"title": "Arouca vs Benfica",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "Estádio Municipal de Arouca",
+"tbd": true
+},
+{
+"id": "401885344",
+"league": "por.1",
+"title": "Braga vs FC Porto",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "Estádio Municipal de Braga",
+"tbd": true
+},
+{
+"id": "401885341",
+"league": "por.1",
+"title": "Rio Ave vs Moreirense",
+"start": "2027-01-10T20:00:00+00:00",
+"venue": "Estádio do Rio Ave",
+"tbd": true
+},
+{
+"id": "401944098",
+"league": "mex.1",
+"title": "Toluca vs Puebla",
+"start": "2027-01-11T00:00:00+00:00",
+"venue": "Estadio Nemesio Díez Riega",
+"tbd": false
+},
+{
+"id": "401944070",
+"league": "mex.1",
+"title": "Pachuca vs Monterrey",
+"start": "2027-01-11T02:00:00+00:00",
+"venue": "Estadio Hidalgo",
+"tbd": false
 }
 ]
