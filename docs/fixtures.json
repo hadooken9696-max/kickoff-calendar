@@ -1976,6 +1976,14 @@
 "tbd": false
 },
 {
+"id": "401882282",
+"league": "esp.2",
+"title": "CD Sabadell vs Real Valladolid",
+"start": "2027-01-08T19:30:00+00:00",
+"venue": "Estadi Municipal de la Nova Creu Alta",
+"tbd": false
+},
+{
 "id": "401884691",
 "league": "ger.1",
 "title": "Borussia Dortmund vs Mainz",
@@ -2037,6 +2045,14 @@
 "title": "Atlético Madrid vs Racing Santander",
 "start": "2027-01-09T13:00:00+00:00",
 "venue": "Riyadh Air Metropolitano",
+"tbd": false
+},
+{
+"id": "401883298",
+"league": "esp.2",
+"title": "RC Celta Fortuna vs Granada",
+"start": "2027-01-09T13:00:00+00:00",
+"venue": "Balaidos",
 "tbd": false
 },
 {
@@ -2272,6 +2288,14 @@
 "tbd": false
 },
 {
+"id": "401883070",
+"league": "esp.2",
+"title": "Albacete vs FC Andorra",
+"start": "2027-01-09T15:15:00+00:00",
+"venue": "Carlos Belmonte",
+"tbd": false
+},
+{
 "id": "401875501",
 "league": "ned.1",
 "title": "Sparta Rotterdam vs Excelsior",
@@ -2293,6 +2317,22 @@
 "title": "AS Roma vs AC Milan",
 "start": "2027-01-09T17:00:00+00:00",
 "venue": "Olimpico",
+"tbd": false
+},
+{
+"id": "401883069",
+"league": "esp.2",
+"title": "Almería vs Las Palmas",
+"start": "2027-01-09T17:30:00+00:00",
+"venue": "Power Horse Stadium",
+"tbd": false
+},
+{
+"id": "401882283",
+"league": "esp.2",
+"title": "Mallorca vs Real Oviedo",
+"start": "2027-01-09T17:30:00+00:00",
+"venue": "Estadi Mallorca Son Moix",
 "tbd": false
 },
 {
@@ -2349,6 +2389,14 @@
 "title": "Real Madrid vs Levante",
 "start": "2027-01-09T20:00:00+00:00",
 "venue": "Santiago Bernabéu",
+"tbd": false
+},
+{
+"id": "401883067",
+"league": "esp.2",
+"title": "Ceuta vs Girona",
+"start": "2027-01-09T20:00:00+00:00",
+"venue": "Estadio Alfonso Murube",
 "tbd": false
 },
 {
@@ -2416,6 +2464,14 @@
 "tbd": false
 },
 {
+"id": "401882280",
+"league": "esp.2",
+"title": "Tenerife vs Burgos",
+"start": "2027-01-10T13:00:00+00:00",
+"venue": "Estadio Heliodoro Rodríguez López",
+"tbd": false
+},
+{
 "id": "401875496",
 "league": "ned.1",
 "title": "ADO Den Haag vs Telstar",
@@ -2480,6 +2536,14 @@
 "tbd": false
 },
 {
+"id": "401883066",
+"league": "esp.2",
+"title": "Leganés vs Eibar",
+"start": "2027-01-10T15:15:00+00:00",
+"venue": "Estadio Municipal de Butarque",
+"tbd": false
+},
+{
 "id": "401885347",
 "league": "por.1",
 "title": "Alverca vs Maritimo",
@@ -2536,6 +2600,14 @@
 "tbd": false
 },
 {
+"id": "401882281",
+"league": "esp.2",
+"title": "Sporting Gijón vs Córdoba",
+"start": "2027-01-10T17:30:00+00:00",
+"venue": "Estadio El Molinón-Enrique Castro \"Quini\"",
+"tbd": false
+},
+{
 "id": "401875035",
 "league": "ita.1",
 "title": "Internazionale vs Juventus",
@@ -2552,92 +2624,12 @@
 "tbd": false
 },
 {
-"id": "401883070",
-"league": "esp.2",
-"title": "Albacete vs FC Andorra",
-"start": "2027-01-10T20:00:00+00:00",
-"venue": "Carlos Belmonte",
-"tbd": true
-},
-{
-"id": "401883069",
-"league": "esp.2",
-"title": "Almería vs Las Palmas",
-"start": "2027-01-10T20:00:00+00:00",
-"venue": "Power Horse Stadium",
-"tbd": true
-},
-{
 "id": "401883068",
 "league": "esp.2",
 "title": "Castellón vs Cádiz",
 "start": "2027-01-10T20:00:00+00:00",
 "venue": "Nou Estadi Castalia",
-"tbd": true
-},
-{
-"id": "401882282",
-"league": "esp.2",
-"title": "CD Sabadell vs Real Valladolid",
-"start": "2027-01-10T20:00:00+00:00",
-"venue": "Estadi Municipal de la Nova Creu Alta",
-"tbd": true
-},
-{
-"id": "401883067",
-"league": "esp.2",
-"title": "Ceuta vs Girona",
-"start": "2027-01-10T20:00:00+00:00",
-"venue": "Estadio Alfonso Murube",
-"tbd": true
-},
-{
-"id": "401883066",
-"league": "esp.2",
-"title": "Leganés vs Eibar",
-"start": "2027-01-10T20:00:00+00:00",
-"venue": "Estadio Municipal de Butarque",
-"tbd": true
-},
-{
-"id": "401882283",
-"league": "esp.2",
-"title": "Mallorca vs Real Oviedo",
-"start": "2027-01-10T20:00:00+00:00",
-"venue": "Estadi Mallorca Son Moix",
-"tbd": true
-},
-{
-"id": "401883298",
-"league": "esp.2",
-"title": "RC Celta Fortuna vs Granada",
-"start": "2027-01-10T20:00:00+00:00",
-"venue": "Balaidos",
-"tbd": true
-},
-{
-"id": "401883065",
-"league": "esp.2",
-"title": "Real Sociedad II vs Eldense",
-"start": "2027-01-10T20:00:00+00:00",
-"venue": "Instalaciones de Zubieta",
-"tbd": true
-},
-{
-"id": "401882281",
-"league": "esp.2",
-"title": "Sporting Gijón vs Córdoba",
-"start": "2027-01-10T20:00:00+00:00",
-"venue": "Estadio El Molinón-Enrique Castro \"Quini\"",
-"tbd": true
-},
-{
-"id": "401882280",
-"league": "esp.2",
-"title": "Tenerife vs Burgos",
-"start": "2027-01-10T20:00:00+00:00",
-"venue": "Estadio Heliodoro Rodríguez López",
-"tbd": true
+"tbd": false
 },
 {
 "id": "401885348",
