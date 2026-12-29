@@ -1,117 +1,5 @@
 [
 {
-"id": "401899473",
-"league": "ita.2",
-"title": "Modena vs Palermo",
-"start": "2026-12-27T11:30:00+00:00",
-"venue": "Alberto Braglia",
-"tbd": false
-},
-{
-"id": "401878299",
-"league": "sco.1",
-"title": "Heart of Midlothian vs Hibernian",
-"start": "2026-12-27T12:00:00+00:00",
-"venue": "Tynecastle Park",
-"tbd": false
-},
-{
-"id": "401878736",
-"league": "eng.1",
-"title": "Coventry City vs Chelsea",
-"start": "2026-12-27T14:00:00+00:00",
-"venue": "Coventry Building Society Arena",
-"tbd": false
-},
-{
-"id": "401899479",
-"league": "ita.2",
-"title": "Arezzo vs Vicenza",
-"start": "2026-12-27T14:00:00+00:00",
-"venue": "Stadio Città di Arezzo",
-"tbd": false
-},
-{
-"id": "401899477",
-"league": "ita.2",
-"title": "Catanzaro vs Empoli",
-"start": "2026-12-27T14:00:00+00:00",
-"venue": "Stadio Nicola Ceravolo",
-"tbd": false
-},
-{
-"id": "401899475",
-"league": "ita.2",
-"title": "Cremonese vs Ascoli",
-"start": "2026-12-27T14:00:00+00:00",
-"venue": "Stadio Giovanni Zini",
-"tbd": false
-},
-{
-"id": "401899474",
-"league": "ita.2",
-"title": "Mantova vs Padova",
-"start": "2026-12-27T14:00:00+00:00",
-"venue": "Stadio Danilo Martelli",
-"tbd": false
-},
-{
-"id": "401899471",
-"league": "ita.2",
-"title": "Sudtirol vs Carrarese",
-"start": "2026-12-27T14:00:00+00:00",
-"venue": "Stadio Druso",
-"tbd": false
-},
-{
-"id": "401899470",
-"league": "ita.2",
-"title": "Virtus Entella vs Benevento",
-"start": "2026-12-27T14:00:00+00:00",
-"venue": "Comunale Aldo Gastaldi",
-"tbd": false
-},
-{
-"id": "401885351",
-"league": "por.1",
-"title": "Santa Clara vs Estrela",
-"start": "2026-12-27T15:30:00+00:00",
-"venue": "Estádio de São Miguel",
-"tbd": false
-},
-{
-"id": "401899476",
-"league": "ita.2",
-"title": "Cesena vs Pisa",
-"start": "2026-12-27T16:15:00+00:00",
-"venue": "Estadio Dino Manuzzi",
-"tbd": false
-},
-{
-"id": "401879195",
-"league": "eng.1",
-"title": "Manchester United vs Nottingham Forest",
-"start": "2026-12-27T16:30:00+00:00",
-"venue": "Old Trafford",
-"tbd": false
-},
-{
-"id": "401899472",
-"league": "ita.2",
-"title": "Sampdoria vs Hellas Verona",
-"start": "2026-12-27T18:30:00+00:00",
-"venue": "Stadio Luigi Ferraris",
-"tbd": false
-},
-{
-"id": "401878735",
-"league": "eng.1",
-"title": "Crystal Palace vs Arsenal",
-"start": "2026-12-27T19:00:00+00:00",
-"venue": "Selhurst Park",
-"tbd": false
-},
-{
 "id": "401885354",
 "league": "por.1",
 "title": "Maritimo vs Braga",
@@ -2309,6 +2197,46 @@
 "title": "Estrela vs Estoril",
 "start": "2027-01-11T20:15:00+00:00",
 "venue": "Estádio José Gomes",
+"tbd": false
+},
+{
+"id": "401884681",
+"league": "ger.1",
+"title": "RB Leipzig vs VfB Stuttgart",
+"start": "2027-01-12T17:30:00+00:00",
+"venue": "Red Bull Arena",
+"tbd": false
+},
+{
+"id": "401884679",
+"league": "ger.1",
+"title": "FC Augsburg vs Borussia Mönchengladbach",
+"start": "2027-01-12T19:30:00+00:00",
+"venue": "WWK Arena",
+"tbd": false
+},
+{
+"id": "401884676",
+"league": "ger.1",
+"title": "FC Cologne vs Borussia Dortmund",
+"start": "2027-01-12T19:30:00+00:00",
+"venue": "RheinEnergieStadion",
+"tbd": false
+},
+{
+"id": "401884678",
+"league": "ger.1",
+"title": "Mainz vs TSG Hoffenheim",
+"start": "2027-01-12T19:30:00+00:00",
+"venue": "MEWA ARENA",
+"tbd": false
+},
+{
+"id": "401878350",
+"league": "sco.1",
+"title": "Dundee United vs Heart of Midlothian",
+"start": "2027-01-12T19:45:00+00:00",
+"venue": "Tannadice Park",
 "tbd": false
 }
 ]
