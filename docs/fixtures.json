@@ -1,29 +1,5 @@
 [
 {
-"id": "401885354",
-"league": "por.1",
-"title": "Maritimo vs Braga",
-"start": "2026-12-28T18:00:00+00:00",
-"venue": "Estádio do Marítimo",
-"tbd": false
-},
-{
-"id": "401885355",
-"league": "por.1",
-"title": "Gil Vicente vs Arouca",
-"start": "2026-12-28T18:45:00+00:00",
-"venue": "Estádio Cidade de Barcelos",
-"tbd": false
-},
-{
-"id": "401885352",
-"league": "por.1",
-"title": "FC Porto vs C.D. Nacional",
-"start": "2026-12-28T20:45:00+00:00",
-"venue": "Estádio do Dragão",
-"tbd": false
-},
-{
 "id": "401879666",
 "league": "eng.2",
 "title": "Wrexham vs Blackburn Rovers",
@@ -2237,6 +2213,54 @@
 "title": "Dundee United vs Heart of Midlothian",
 "start": "2027-01-12T19:45:00+00:00",
 "venue": "Tannadice Park",
+"tbd": false
+},
+{
+"id": "401884674",
+"league": "ger.1",
+"title": "SV Elversberg vs Eintracht Frankfurt",
+"start": "2027-01-13T17:30:00+00:00",
+"venue": "URSAPHARM-Arena an der Kaiserlinde",
+"tbd": false
+},
+{
+"id": "401884677",
+"league": "ger.1",
+"title": "1. FC Union Berlin vs SC Paderborn 07",
+"start": "2027-01-13T19:30:00+00:00",
+"venue": "Stadion An der Alten Försterei",
+"tbd": false
+},
+{
+"id": "401884682",
+"league": "ger.1",
+"title": "Bayern Munich vs Bayer Leverkusen",
+"start": "2027-01-13T19:30:00+00:00",
+"venue": "Allianz Arena",
+"tbd": false
+},
+{
+"id": "401884680",
+"league": "ger.1",
+"title": "SC Freiburg vs Hamburg SV",
+"start": "2027-01-13T19:30:00+00:00",
+"venue": "Europa-Park Stadion",
+"tbd": false
+},
+{
+"id": "401878314",
+"league": "sco.1",
+"title": "Celtic vs Hibernian",
+"start": "2027-01-13T19:45:00+00:00",
+"venue": "Celtic Park",
+"tbd": false
+},
+{
+"id": "401878309",
+"league": "sco.1",
+"title": "St Johnstone vs Rangers",
+"start": "2027-01-13T20:00:00+00:00",
+"venue": "McDiarmid Park",
 "tbd": false
 }
 ]
